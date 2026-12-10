@@ -1,0 +1,54 @@
+name: Atualizar concursos
+
+on:
+  schedule:
+    - cron: "0 9,21 * * *"   # 06:00 e 18:00 no horário de Brasília
+  workflow_dispatch: {}      # botão "Run workflow" para rodar na hora
+  push:
+    branches: [main]
+    paths: ["site/**", "coletor/**"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: atualizar
+  cancel-in-progress: false
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Coletar editais
+        run: python coletor/coletar.py
+
+      - name: Salvar dados no repositório
+        run: |
+          git config user.name "robo-concursos"
+          git config user.email "robo-concursos@users.noreply.github.com"
+          git add site/dados.json
+          git diff --cached --quiet || git commit -m "Atualiza editais $(date -u +%Y-%m-%d)"
+          git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  publicar:
+    needs: coletar
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

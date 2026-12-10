@@ -1,0 +1,18 @@
+{
+ "_leia": "Arquivo editado à mão. 'editais': editais que o robô não encontra sozinho. 'ajustes': corrige ou completa um edital coletado (chave = link do PCI). 'esconder': links coletados que não devem aparecer. Datas no formato AAAA-MM-DD. lv = níveis: F fundamental, M médio, T técnico, S superior.",
+ "editais": [
+  {"id": "sl-mpmg-estagio-2026", "t": "Estágio em Direito · Comarca de Sete Lagoas", "org": "Ministério Público de Minas Gerais", "c": "Sete Lagoas", "y": "Estágio / residência", "lv": "S", "esc": "Superior em curso", "i": "2026-12-07", "f": "2026-12-11", "banca": "MPMG", "how": "Formulário eletrônico", "u": "https://setelagoas.com.br/noticias/concursos-e-vagas/292144-mpmg-anuncia-vaga-de-estagio-em-direito-em-sete-lagoas-inscricoes-comecam-dia-7/"},
+  {"id": "sl-oficinas-2026", "t": "Instrutores de oficinas pedagógicas", "org": "Prefeitura de Sete Lagoas", "c": "Sete Lagoas", "y": "Processo seletivo", "i": "2026-12-01", "f": "2026-12-08", "pd": "2026-12-14", "px": "Resultado final 14/12", "how": "Inscrição só pela internet", "u": "https://setelagoas.com.br/noticias/concursos-e-vagas/291836-prefeitura-de-sete-lagoas-publica-edital-para-contratacao-de-instrutores-de-oficinas-pedagogicas-inscricoes-comecam-em-1o-de-dezembro/"},
+  {"id": "pl-educacao-2027", "t": "Seleção temporária da Educação 2027", "org": "Prefeitura de Pedro Leopoldo", "c": "Pedro Leopoldo", "y": "Processo seletivo", "i": "2026-12-02", "f": "2026-12-10", "how": "Cada candidato pode se inscrever em até duas funções", "u": "https://setelagoas.com.br/noticias/regiao/pedro-leopoldo/292139-prefeitura-de-pedro-leopoldo-abre-selecao-para-contratacao-temporaria-na-educacao-em-2027/", "u2": "https://pl.mg.gov.br/publicacoes/concursos-e-processos-seletivos/"},
+  {"id": "pl-concurso-ibgp", "t": "Concurso da Prefeitura, com Guarda Municipal", "org": "Prefeitura de Pedro Leopoldo", "c": "Pedro Leopoldo", "y": "Concurso público", "v": "35 vagas em 8 cargos", "banca": "IBGP", "how": "Prova objetiva; Guarda Civil tem discursiva, TAF, psicológico e investigação social", "note": "Banca contratada em 30/09/2026. Inscrições de 30 dias, datas ainda não divulgadas.", "u": "https://www.monsterconcursos.com.br/blog/concurso-pedro-leopoldo-mg-2026-ibgp-guarda-municipal"},
+  {"id": "cb-cras-007-2026", "t": "Seletivo simplificado CRAS · Edital 007/2026", "org": "Prefeitura de Capim Branco", "c": "Capim Branco", "y": "Processo seletivo", "per": "encerradas", "pd": "2026-11-23", "px": "Resultado preliminar 23/11", "forced": "encerrada", "u": "https://www.capimbranco.mg.gov.br/"}
+ ],
+ "ajustes": {
+  "https://www.pciconcursos.com.br/noticias/fumep-de-sete-lagoas-mg-retifica-concurso-publico-para-diversos-niveis-de-escolaridade": {"banca": "Fundep", "i": "2026-10-19", "v": "39 a 41 + cadastro", "note": "Retificação elevou as vagas para 41 em algumas fontes."},
+  "https://www.pciconcursos.com.br/noticias/prefeitura-de-matozinhos-mg-abre-concurso-publico-com-salario-de-4-2-mil": {"banca": "IBGP", "i": "2026-06-08", "pd": "2026-08-02", "px": "Prova 02/08"},
+  "https://www.pciconcursos.com.br/noticias/saae-de-sete-lagoas-mg-abre-processo-seletivo-para-diversos-cargos": {"banca": "Instituto IMESO", "i": "2026-07-27", "pd": "2026-09-20", "px": "Prova 20/09"},
+  "https://www.pciconcursos.com.br/noticias/camara-de-prudente-de-morais-mg-abre-concurso-para-auxiliar-administrativo-e-auxiliar-de-servicos-gerais": {"i": "2026-09-14", "pd": "2026-12-17", "px": "Prova 29/11 · resultado final 17/12", "forced": "resultado"},
+  "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-de-pirapama-mg-abre-concurso-com-salarios-de-ate-6221": {"i": "2026-10-12"}
+ },
+ "esconder": []
+}

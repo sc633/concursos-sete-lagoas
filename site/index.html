@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Concursos Sete Lagoas e região</title>
+<meta name="claude:search" content="Buscador de concursos públicos, processos seletivos e estágios em Sete Lagoas e cidades vizinhas em Minas Gerais. A pessoa filtra por cidade, situação, tipo, nível escolar (fundamental, médio, técnico, superior) e distância, vê uma linha do tempo dos prazos de inscrição e provas, marca favoritos e adiciona editais próprios. Os dados são atualizados todo dia por um coletor automático. Parece um quadro de editais de diário oficial, em azul de lagoa com destaque laranja.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday tool, clear and trustworthy
+   IDEA the mural de editais of a prefeitura: stamped notices with dates
+   PICTURE a timeline of inscription windows and exam days around today
+   COLOUR lagoon blue ground band, white paper, orange stamp for "abertas"
+   TYPE Libre Franklin 800 + Source Sans 3
+   LAYOUT band with title + counters + timeline; then filters and notices in a grid; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#08141d);--ink:light-dark(#0d1b26,#e8f0f5);--mute:light-dark(#4d6070,#9fb3c2);--lake:light-dark(#0b4f7c,#0d3550);--lake2:light-dark(#e7f1f8,#10283a);--line:light-dark(#d5e1ea,#1f3a4f);--card:light-dark(#ffffff,#0d1e2b);--hot:light-dark(#e8590c,#ff8a3d);--ok:light-dark(#1a7f4b,#4cc38a);--soon:light-dark(#7048e8,#a58cff);--off:light-dark(#8a99a6,#6b7d8c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Libre Franklin",system-ui,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0}
+.band{padding:clamp(24px,4vw,52px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.top{background:var(--lake);color:#fff}
+.top h1{font-size:clamp(30px,4.6vw,48px);font-weight:800;text-wrap:balance;max-width:18ch}
+.top p{margin:10px 0 0;color:#cfe3f1;max-width:62ch}
+.head{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;align-items:end}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(7.5em,1fr));gap:10px}
+.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:10px;padding:10px 12px;text-align:left;color:#fff;font:inherit;cursor:pointer}
+.stat:hover,.stat:focus-visible{background:rgba(255,255,255,.16);outline:2px solid #fff;outline-offset:1px}
+.stat b{display:block;font:800 clamp(26px,3.4vw,36px)/1 "Libre Franklin",sans-serif}
+.stat span{font-size:14px;color:#d8e8f3}
+.tl{margin-top:26px;background:rgba(0,0,0,.18);border-radius:12px;padding:14px 14px 8px}
+.tl h2{font-size:17px;font-weight:700;margin-bottom:8px;color:#fff}
+.fig{position:relative;min-height:260px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig text{font:13px "Source Sans 3",sans-serif;fill:#e6f1f8}
+.key{display:flex;flex-wrap:wrap;gap:14px;font-size:14px;color:#cfe3f1;margin:6px 0 4px}
+.key i{display:inline-block;width:14px;height:10px;border-radius:3px;margin-right:6px;vertical-align:middle}
+.tools{display:grid;grid-template-columns:minmax(0,2fr) repeat(4,minmax(0,1fr));gap:10px;align-items:end}
+label{display:block;font-size:14px;font-weight:600;color:var(--mute);margin-bottom:4px}
+input,select{width:100%;font:16px "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;min-height:44px}
+input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--hot);outline-offset:1px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{font:600 15px "Source Sans 3",sans-serif;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--lake);border-color:var(--lake);color:#fff}
+.chip small{color:inherit;opacity:.7;font-size:13px;margin-left:4px}
+.bar{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;margin:20px 0 12px}
+.bar h2{font-size:24px}
+.btn{font:700 15px "Source Sans 3",sans-serif;border-radius:8px;padding:10px 16px;min-height:44px;cursor:pointer;border:1px solid var(--lake);background:var(--lake);color:#fff}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:10px;position:relative}
+.card h3{font-size:19px;font-weight:700;padding-right:44px}
+.org{font-size:15px;color:var(--mute)}
+.st{display:inline-block;font:700 13px "Source Sans 3",sans-serif;border:2px solid currentColor;border-radius:6px;padding:1px 8px;transform:rotate(-2deg);white-space:nowrap}
+.s-aberta{color:var(--hot)}.s-breve{color:var(--soon)}.s-prova{color:var(--ok)}.s-encerrada,.s-resultado{color:var(--off)}.s-previsto{color:var(--lake)}
+:root[data-theme=dark] .s-previsto{color:#7cc0ea}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .s-previsto{color:#7cc0ea}}
+.meta{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 12px;font-size:15px;margin:0}
+.meta dt{color:var(--mute)}.meta dd{margin:0}
+.nw{white-space:nowrap}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.lvs{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:14px;color:var(--mute)}
+.lv{font:700 13px "Source Sans 3",sans-serif;border-radius:6px;padding:2px 8px;background:var(--lake);color:#fff}
+.lv.no{background:transparent;color:var(--mute);border:1px dashed var(--line);font-weight:600}
+.hint{font-size:14px;color:var(--mute);margin:-4px 0 12px}
+.tag{font-size:13px;background:var(--lake2);border-radius:6px;padding:2px 8px}
+.note{font-size:14px;color:var(--mute);border-left:3px solid var(--line);padding-left:10px}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:auto;font-size:15px}
+a{color:var(--lake);font-weight:600}
+:root[data-theme=dark] a{color:#7cc0ea}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) a{color:#7cc0ea}}
+.fav{position:absolute;top:10px;right:10px;width:44px;height:44px;border:0;background:none;cursor:pointer;color:var(--off);font-size:24px;line-height:1}
+.fav[aria-pressed=true]{color:var(--hot)}
+.del{background:none;border:0;color:var(--mute);text-decoration:underline;cursor:pointer;font:inherit;padding:0}
+.empty{padding:28px;border:1px dashed var(--line);border-radius:12px;text-align:center;color:var(--mute)}
+.none{background:var(--lake2)}
+.none ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;padding:0;list-style:none;margin:14px 0 0}
+.none li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:15px}
+.none li b{display:block;font-size:16px}
+dialog{border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);width:min(560px,94vw);padding:20px}
+dialog::backdrop{background:rgba(5,20,30,.55)}
+.form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.form .full{grid-column:1/-1}
+.foot{font-size:14px;color:var(--mute)}
+@media(max-width:860px){.head{grid-template-columns:minmax(0,1fr)}.tools{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.tools .q{grid-column:1/-1}}
+@media(max-width:600px){.form{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:no-preference){.card{animation:in .25s ease both}@keyframes in{from{opacity:0;transform:translateY(6px)}}}
+</style>
+</head>
+<body>
+<header class="band top">
+ <div class="wrap">
+  <div class="head">
+   <div>
+    <h1 id="headline">Concursos em Sete Lagoas e região</h1>
+    <p id="sub">Concursos, processos seletivos e estágios num raio de cerca de 90 km de Sete Lagoas, atualizados todo dia.</p>
+   </div>
+   <div class="stats" id="stats"></div>
+  </div>
+  <div class="tl">
+   <h2>Prazos: 2 semanas antes e 4 semanas depois de hoje</h2>
+   <div class="key"><span><i style="background:#ff8a3d"></i>Inscrições</span><span><i style="background:#4cc38a;border-radius:50%;width:10px"></i>Prova ou resultado</span><span><i style="background:#fff;width:2px"></i>Hoje</span></div>
+   <div class="fig" id="figbox"><svg id="fig" role="img" aria-label="Linha do tempo das inscrições e provas"></svg></div>
+  </div>
+ </div>
+</header>
+
+<main class="band">
+ <div class="wrap">
+  <div class="tools">
+   <div class="q"><label for="q">Buscar</label><input id="q" type="search" placeholder="Cargo, órgão, banca… ex.: professor, guarda, FUMEP"></div>
+   <div><label for="fs">Situação</label><select id="fs"><option value="">Todas</option><option value="aberta">Inscrições abertas</option><option value="breve">Abre em breve</option><option value="prova">Prova marcada</option><option value="previsto">Previsto</option><option value="resultado">Em resultado</option><option value="encerrada">Encerrada</option></select></div>
+   <div><label for="ft">Tipo</label><select id="ft"><option value="">Todos</option><option>Concurso público</option><option>Processo seletivo</option><option>Estágio / residência</option></select></div>
+   <div><label for="fn">Nível escolar</label><select id="fn"><option value="">Todos</option><option value="F">Fundamental</option><option value="M">Médio</option><option value="T">Técnico</option><option value="S">Superior</option></select></div>
+   <div><label for="fk">Distância de Sete Lagoas</label><select id="fk"><option value="999">Qualquer</option><option value="15">Até 15 km</option><option value="40">Até 40 km</option><option value="60">Até 60 km</option></select></div>
+  </div>
+  <div class="chips" id="cities" aria-label="Filtrar por cidade"></div>
+
+  <div class="bar">
+   <h2 id="count">Editais</h2>
+   <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <button class="btn ghost" id="favonly" aria-pressed="false">☆ Só favoritos</button>
+    <button class="btn ghost" id="reset">Limpar filtros</button>
+    <button class="btn" id="add">Adicionar edital</button>
+   </div>
+  </div>
+  <p class="hint" id="hint" hidden></p>
+  <div class="grid" id="list"></div>
+ </div>
+</main>
+
+<section class="band none">
+ <div class="wrap">
+  <h2 style="font-size:24px">Cidades sem edital aberto agora</h2>
+  <p class="foot" style="margin:6px 0 0">Nenhuma inscrição aberta, prevista ou com prova marcada nas fontes de hoje. Vale olhar o site da prefeitura ou o Diário Oficial dos Municípios Mineiros (AMM).</p>
+  <ul id="nonelist"></ul>
+ </div>
+</section>
+
+<section class="band" id="newsband" hidden>
+ <div class="wrap">
+  <h2 style="font-size:24px">Notícias locais sobre concursos</h2>
+  <ul id="news" style="margin:12px 0 0;padding-left:20px;display:grid;gap:6px"></ul>
+ </div>
+</section>
+
+<footer class="band">
+ <div class="wrap foot">
+  <b id="upd">Carregando dados…</b> O robô coleta todo dia as páginas de cada cidade no PCI Concursos e as notícias do SeteLagoas.com.br; alguns editais são cadastrados à mão. Datas e valores podem mudar por retificação: confirme sempre no edital oficial antes de se inscrever. Distâncias são aproximadas, por estrada. Editais que você adicionar e seus favoritos ficam salvos só neste navegador.
+ </div>
+</footer>
+
+<dialog id="dlg">
+ <form id="frm" class="form" method="dialog">
+  <h2 class="full" style="font-size:22px">Adicionar edital</h2>
+  <div class="full"><label for="a-t">Título *</label><input id="a-t" required placeholder="ex.: Concurso Prefeitura de Paraopeba"></div>
+  <div><label for="a-c">Cidade *</label><select id="a-c" required></select></div>
+  <div><label for="a-y">Tipo</label><select id="a-y"><option>Concurso público</option><option>Processo seletivo</option><option>Estágio / residência</option></select></div>
+  <div><label for="a-i">Inscrições de</label><input id="a-i" type="date"></div>
+  <div><label for="a-f">até</label><input id="a-f" type="date"></div>
+  <div><label for="a-p">Prova</label><input id="a-p" type="date"></div>
+  <div><label for="a-v">Vagas</label><input id="a-v" placeholder="ex.: 12 + cadastro"></div>
+  <fieldset class="full" style="border:1px solid var(--line);border-radius:8px;padding:8px 12px"><legend style="font-size:14px;font-weight:600;color:var(--mute)">Nível escolar</legend><div style="display:flex;flex-wrap:wrap;gap:14px"><label style="display:flex;gap:6px;align-items:center;color:var(--ink);font-weight:400;margin:0"><input type="checkbox" value="F" class="a-lv" style="width:20px;min-height:20px"> Fundamental</label><label style="display:flex;gap:6px;align-items:center;color:var(--ink);font-weight:400;margin:0"><input type="checkbox" value="M" class="a-lv" style="width:20px;min-height:20px"> Médio</label><label style="display:flex;gap:6px;align-items:center;color:var(--ink);font-weight:400;margin:0"><input type="checkbox" value="T" class="a-lv" style="width:20px;min-height:20px"> Técnico</label><label style="display:flex;gap:6px;align-items:center;color:var(--ink);font-weight:400;margin:0"><input type="checkbox" value="S" class="a-lv" style="width:20px;min-height:20px"> Superior</label></div></fieldset>
+  <div class="full"><label for="a-s">Salário / cargos</label><input id="a-s" placeholder="ex.: até R$ 3.200 · professor, motorista"></div>
+  <div class="full"><label for="a-u">Link do edital</label><input id="a-u" type="url" placeholder="https://"></div>
+  <div class="full" style="display:flex;gap:8px;justify-content:flex-end"><button type="button" class="btn ghost" id="cancel">Cancelar</button><button class="btn" id="save">Salvar</button></div>
+ </form>
+</dialog>
+
+<script>
+{
+let CITIES={},BASE=[],NEWS=[],UPD="";
+const LBL={aberta:"Inscrições abertas",breve:"Abre em breve",prova:"Prova marcada",previsto:"Previsto",resultado:"Em resultado",encerrada:"Encerrada"};
+const ORD={aberta:0,breve:1,prova:2,previsto:3,resultado:4,encerrada:5};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pd=s=>{if(!s)return null;const[a,b,c]=s.split("-").map(Number);return new Date(a,b-1,c)};
+const now=new Date();const T=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+const DAY=864e5;const dd=d=>Math.round((d-T)/DAY);
+const br=s=>{const d=pd(s);return d?d.toLocaleDateString("pt-BR",{day:"2-digit",month:"2-digit"}):""};
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let mine=store.get("cslr-mine",[]);let favs=new Set(store.get("cslr-fav",[]));
+const LV={F:"Fundamental",M:"Médio",T:"Técnico",S:"Superior"};
+let st={q:"",s:"",t:"",n:"",k:999,city:"",fav:false};
+const status=x=>{if(x.forced&&(!x.pd||T<=pd(x.pd)||!x.f))return x.forced;const i=pd(x.i),f=pd(x.f),p=pd(x.pd);
+ if(!i&&!f)return"previsto";if(i&&T<i)return"breve";if(f&&T<=f)return"aberta";if(p&&T<=p)return x.px&&/prova/i.test(x.px)&&dd(p)>=0&&!/resultado final/i.test(x.px)?"prova":"resultado";return"encerrada"};
+const all=()=>BASE.concat(mine).map(x=>({...x,s:status(x),km:CITIES[x.c]??null}));
+const deadline=x=>{if(x.s==="aberta"){const n=dd(pd(x.f));return n===0?"Último dia hoje":n===1?"Termina amanhã":`Faltam ${n} dias`}if(x.s==="breve"){const n=dd(pd(x.i));return n===1?"Abre amanhã":`Abre em ${n} dias`}if(x.s==="prova"){const n=dd(pd(x.pd));return n===0?"Prova hoje":`Prova em ${n} dias`}return""};
+const match=x=>{if(st.s&&x.s!==st.s)return false;if(st.t&&x.y!==st.t)return false;if(st.n&&!(x.lv||"").includes(st.n))return false;if(st.city&&x.c!==st.city)return false;if(x.km!=null&&x.km>st.k)return false;if(st.fav&&!favs.has(x.id))return false;
+ if(st.q){const h=[x.t,x.org,x.c,x.banca,x.how,x.esc,x.v,x.sal,x.note,x.cargos].join(" ").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();for(const w of st.q.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().split(/\s+/).filter(Boolean))if(!h.includes(w))return false}return true};
+const card=x=>{const per=x.per?esc(x.per):(x.i||x.f)?`<span class="nw">${x.i?br(x.i):"?"}</span> a <span class="nw">${x.f?br(x.f):"?"}</span>`:"Datas a divulgar";
+ const rows=[["Inscrições",per],x.px?["Próxima etapa",esc(x.px)]:null,x.v?["Vagas",esc(x.v)]:null,x.sal?["Salário",esc(x.sal)]:null,x.tax?["Taxa",esc(x.tax)]:null,x.banca?["Banca",esc(x.banca)]:null].filter(Boolean);
+ const dl=deadline(x);const u=/^https?:\/\//.test(x.u||"")?x.u:"";const u2=/^https?:\/\//.test(x.u2||"")?x.u2:"";
+ return`<article class="card"><button class="fav" data-fav="${esc(x.id)}" aria-pressed="${favs.has(x.id)}" aria-label="Favoritar">${favs.has(x.id)?"★":"☆"}</button>
+ <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><span class="st s-${x.s}">${LBL[x.s]}</span>${dl?`<b style="font-size:15px">${dl}</b>`:""}</div>
+ <h3>${esc(x.t)}</h3>${x.org&&!x.t.startsWith(x.org)?`<div class="org">${esc(x.org)}</div>`:""}
+ <div class="lvs">${x.lv?[...x.lv].filter(c=>LV[c]).map(c=>`<span class="lv">${LV[c]}</span>`).join("")+(x.mpmg?"":""):`<span class="lv no">Nível ${x.esc&&!/conforme|vários/i.test(x.esc)?esc(x.esc):"não informado"}</span>`}${x.lv==="S"&&/curso/i.test(x.esc||"")?"<span>cursando</span>":""}</div>
+ <div class="tags"><span class="tag">${esc(x.c)}${x.km?` · ${x.km} km`:""}</span><span class="tag">${esc(x.y)}</span>${x.mine?`<span class="tag">Adicionado por você</span>`:""}</div>
+ <dl class="meta">${rows.map(r=>`<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join("")}</dl>
+ ${x.cargos&&!/^vários cargos$/i.test(x.cargos)?`<div style="font-size:15px"><b>Cargos:</b> ${esc(x.cargos)}</div>`:""}${x.how?`<div style="font-size:15px">${esc(x.how)}</div>`:""}${x.note?`<div class="note">${esc(x.note)}</div>`:""}
+ <div class="links">${u?`<a href="${esc(u)}" target="_blank" rel="noopener">Ver detalhes</a>`:`<span class="foot">Sem link confiável</span>`}${x.fonte?`<span class="foot">Fonte: ${esc(x.fonte)}</span>`:""}${u2?`<a href="${esc(u2)}" target="_blank" rel="noopener">Outra fonte</a>`:""}${x.mine?`<button class="del" data-del="${esc(x.id)}">Remover</button>`:""}</div></article>`};
+const L=document.getElementById("list"),S=document.getElementById("stats"),C=document.getElementById("cities");
+const render=()=>{const A=all();const R=A.filter(match).sort((a,b)=>ORD[a.s]-ORD[b.s]||(pd(a.f||a.pd)||9e15)-(pd(b.f||b.pd)||9e15));
+ const n=k=>A.filter(x=>x.s===k).length;
+ S.innerHTML=[["aberta","abertas agora"],["breve","abrem em breve"],["prova","provas marcadas"],["previsto","previstos"]].map(([k,l])=>`<button class="stat" data-s="${k}"><b>${n(k)}</b><span>${l}</span></button>`).join("");
+ const cs=[...new Set(A.map(x=>x.c))].sort((a,b)=>(CITIES[a]??99)-(CITIES[b]??99));
+ C.innerHTML=`<button class="chip" data-c="" aria-pressed="${!st.city}">Todas</button>`+cs.map(c=>`<button class="chip" data-c="${esc(c)}" aria-pressed="${st.city===c}">${esc(c)}<small>${A.filter(x=>x.c===c).length}</small></button>`).join("");
+ document.getElementById("count").textContent=`${R.length} ${R.length===1?"edital":"editais"}`;
+ const hid=st.n?A.filter(x=>!x.lv&&match({...x,lv:st.n})).length:0;const H=document.getElementById("hint");H.hidden=!hid;H.textContent=hid?`${hid} ${hid===1?"edital não informa":"editais não informam"} o nível e ${hid===1?"ficou oculto":"ficaram ocultos"}. Veja em "Todos".`:"";
+ L.innerHTML=R.length?R.map(card).join(""):`<div class="empty">Nenhum edital com esses filtros. <button class="del" id="r2">Limpar filtros</button></div>`;
+ document.getElementById("favonly").setAttribute("aria-pressed",st.fav);document.getElementById("favonly").textContent=(st.fav?"★":"☆")+" Só favoritos";
+ draw();store.set("cslr-filt",st)};
+const svg=document.getElementById("fig"),box=document.getElementById("figbox");
+const lab=x=>x.cargos&&!/^vários cargos$/i.test(x.cargos)?x.cargos:(x.org&&x.org!==x.t?x.org:x.t);
+const cut=(t,n)=>t.length>n?t.slice(0,n-1)+"…":t;
+const draw=()=>{const W=svg.clientWidth;if(!W||!BASE.length)return;const from=-14,to=28;
+ const items=all().filter(x=>{const i=pd(x.i),f=pd(x.f),p=pd(x.pd);const a=i?dd(i):f?dd(f):null,b=f?dd(f):a;return(a!=null&&b>=from&&a<=to)||(p&&dd(p)>=from&&dd(p)<=to)}).filter(match).sort((a,b)=>(pd(a.i||a.f||a.pd))-(pd(b.i||b.f||b.pd)));
+ const narrow=W<520,lw=narrow?0:Math.min(250,W*.34),top=24,rh=narrow?34:24;const H=Math.max(140,top+items.length*rh+10);box.style.minHeight=H+"px";
+ const x0=lw+8,x1=W-14,X=d=>x0+(d-from)/(to-from)*(x1-x0);let s="";
+ for(let d=from;d<=to;d+=7){const dt=new Date(T.getTime()+d*DAY);s+=`<line x1="${X(d)}" x2="${X(d)}" y1="${top-6}" y2="${H}" stroke="rgba(255,255,255,.15)"/><text x="${X(d)}" y="14" text-anchor="middle">${dt.toLocaleDateString("pt-BR",{day:"2-digit",month:"2-digit"})}</text>`}
+ items.forEach((x,k)=>{const y=top+k*rh+(narrow?16:6);const i=pd(x.i),f=pd(x.f),p=pd(x.pd);
+  if(narrow)s+=`<text x="${x0}" y="${y-4}">${esc(cut(x.c+" · "+lab(x),Math.floor(W/7.2)))}</text>`;else s+=`<text x="${lw}" y="${y+10}" text-anchor="end">${esc(cut(x.c+" · "+lab(x),Math.floor(lw/6.6)))}</text>`;
+  if(f){const a=Math.max(from,i?dd(i):dd(f)),b=Math.min(to,dd(f)+1);if(b>a)s+=`<rect x="${X(a)}" y="${y+2}" width="${Math.max(4,X(b)-X(a))}" height="11" rx="3" fill="#ff8a3d"/>`}
+  if(p&&dd(p)>=from&&dd(p)<=to)s+=`<circle cx="${X(dd(p)+.5)}" cy="${y+7.5}" r="5.5" fill="#4cc38a" stroke="#0b4f7c" stroke-width="2"/>`});
+ if(!items.length)s+=`<text x="${W/2}" y="${H/2}" text-anchor="middle">Nenhum prazo nesse período com os filtros atuais</text>`;
+ s+=`<line x1="${X(0)}" x2="${X(0)}" y1="${top-6}" y2="${H}" stroke="#fff" stroke-width="2"/><text x="${X(0)+4}" y="${top+2}" font-weight="700">hoje</text>`;
+ svg.innerHTML=s};
+const ro=new ResizeObserver(draw);ro.observe(box);
+const saved=store.get("cslr-filt",null);if(saved)st={...st,...saved};
+const fn=document.getElementById("fn"),q=document.getElementById("q"),fs=document.getElementById("fs"),ft=document.getElementById("ft"),fk=document.getElementById("fk");
+const sync=()=>{fn.value=st.n||"";q.value=st.q;fs.value=st.s;ft.value=st.t;fk.value=String(st.k)};sync();
+q.addEventListener("input",()=>{st.q=q.value;render()});fs.addEventListener("change",()=>{st.s=fs.value;render()});ft.addEventListener("change",()=>{st.t=ft.value;render()});fn.addEventListener("change",()=>{st.n=fn.value;render()});fk.addEventListener("change",()=>{st.k=+fk.value;render()});
+const reset=()=>{st={q:"",s:"",t:"",n:"",k:999,city:"",fav:false};sync();render()};
+document.getElementById("reset").addEventListener("click",reset);
+document.getElementById("favonly").addEventListener("click",()=>{st.fav=!st.fav;render()});
+document.addEventListener("click",e=>{const b=e.target.closest("[data-fav],[data-del],[data-c],[data-s],#r2");if(!b)return;
+ if(b.id==="r2")return reset();
+ if(b.dataset.fav!=null){const id=b.dataset.fav;favs.has(id)?favs.delete(id):favs.add(id);store.set("cslr-fav",[...favs])}
+ else if(b.dataset.del!=null){mine=mine.filter(x=>x.id!==b.dataset.del);store.set("cslr-mine",mine)}
+ else if(b.dataset.c!=null){st.city=b.dataset.c}
+ else if(b.dataset.s!=null){st.s=st.s===b.dataset.s?"":b.dataset.s;sync()}
+ render()});
+const dlg=document.getElementById("dlg"),frm=document.getElementById("frm");
+document.getElementById("add").addEventListener("click",()=>{frm.reset();dlg.showModal?dlg.showModal():dlg.setAttribute("open","")});
+document.getElementById("cancel").addEventListener("click",()=>dlg.close());
+frm.addEventListener("submit",e=>{e.preventDefault();const g=id=>document.getElementById(id).value.trim();if(!g("a-t"))return;
+ const sv=g("a-s");mine.push({id:"m"+Date.now(),mine:true,lv:[...document.querySelectorAll(".a-lv:checked")].map(c=>c.value).join(""),t:g("a-t"),org:"",c:g("a-c"),y:g("a-y"),i:g("a-i"),f:g("a-f"),pd:g("a-p"),px:g("a-p")?"Prova "+br(g("a-p")):"",v:g("a-v"),sal:sv,u:g("a-u"),banca:"",how:""});
+ store.set("cslr-mine",mine);dlg.close();render()});
+const extras=()=>{const A=all();const ativos=new Set(A.filter(x=>["aberta","breve","prova","previsto"].includes(x.s)).map(x=>x.c));
+ document.getElementById("nonelist").innerHTML=Object.keys(CITIES).filter(c=>!ativos.has(c)).map(c=>{const ult=A.filter(x=>x.c===c&&x.f).sort((a,b)=>b.f.localeCompare(a.f))[0];return`<li><b>${esc(c)} · ${CITIES[c]} km</b>${ult?`Último encerrado: ${esc(ult.t)} (${br(ult.f)}/${ult.f.slice(0,4)})`:"Nenhum edital recente nas fontes."}</li>`}).join("");
+ document.getElementById("newsband").hidden=!NEWS.length;
+ document.getElementById("news").innerHTML=NEWS.map(n=>/^https?:\/\//.test(n.u)?`<li><a href="${esc(n.u)}" target="_blank" rel="noopener">${esc(n.t)}</a></li>`:"").join("");
+ document.getElementById("upd").textContent=UPD?`Dados atualizados em ${UPD.slice(8,10)}/${UPD.slice(5,7)}/${UPD.slice(0,4)} às ${UPD.slice(11)}.`:"";
+ document.getElementById("a-c").innerHTML=Object.keys(CITIES).map(c=>`<option>${esc(c)}</option>`).join("")};
+L.innerHTML=`<div class="empty">Carregando editais…</div>`;
+fetch("dados.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
+ CITIES=d.cidades||{};BASE=(d.editais||[]).map(x=>({...x,id:x.id||x.u}));NEWS=d.noticias||[];UPD=d.atualizado_em||"";extras();render()
+}).catch(()=>{L.innerHTML=`<div class="empty">Não foi possível carregar os dados agora. Tente recarregar a página.</div>`;document.getElementById("upd").textContent=""});
+}
+</script>
+</body>
+</html>
