@@ -32,7 +32,7 @@ CIDADES = {
 }
 UA = "Mozilla/5.0 (compatible; ColetorConcursosRegiao/1.0)"
 PAUSA = 1.5            # segundos entre pedidos, para não sobrecarregar os sites
-MAX_DETALHES = 25      # páginas de detalhe novas lidas por execução
+MAX_DETALHES = 40      # páginas de detalhe novas lidas por execução
 GUARDAR_DIAS = 400     # descarta editais encerrados há mais tempo que isso
 
 MESES = {m: i for i, m in enumerate(
@@ -156,26 +156,100 @@ def coletar_pci() -> list[dict]:
             c = cidade_de(titulo)
             if not c:  # item de outra cidade ("arredores")
                 continue
-            partes = [texto(x) for x in re.split(r"<br\s*/?>", m["cd"])]
-            partes = [p for p in partes if p]
-            bruto = texto(m["cd"])
-            ini, fim = ler_prazo(texto(m["ce"]))
-            if not fim:  # notícia antiga sem prazo (suspensões, resultados)
+            it = ler_bloco(m)
+            if not it:  # notícia antiga sem prazo (suspensões, resultados)
                 continue
-            vagas = re.match(r"^(\d+\s+vagas?|Cadastro de reserva|Vagas)", bruto, re.I)
-            sal = re.search(r"até R\$\s*[\d.,]+", bruto)
-            niveis = ler_niveis(partes[-1]) if partes else ""
-            cargos = partes[1] if len(partes) >= 3 else ""
-            achados[link] = {
-                "id": "pci-" + slug(link.rsplit("/", 1)[-1])[:60],
-                "t": titulo, "org": orgao_de(titulo), "c": c, "y": tipo_de(titulo),
-                "lv": niveis, "esc": partes[-1] if partes else "",
-                "v": (vagas.group(1) if vagas and vagas.group(1).lower() != "vagas" else ""),
-                "sal": sal.group(0) if sal else "", "cargos": cargos,
-                "i": ini, "f": fim, "u": link, "fonte": "PCI Concursos",
-            }
+            it["c"] = c
+            org = orgao_nacional(titulo)
+            if org:
+                it["nac"] = org
+            achados[link] = it
             n += 1
         print(f"PCI {cidade}: {n} itens")
+    return list(achados.values())
+
+
+def ler_bloco(m: re.Match) -> dict | None:
+    """Transforma um item da lista do PCI num edital."""
+    titulo = html.unescape(m["titulo"]).strip()
+    partes = [texto(x) for x in re.split(r"<br\s*/?>", m["cd"])]
+    partes = [p for p in partes if p]
+    bruto = texto(m["cd"])
+    ini, fim = ler_prazo(texto(m["ce"]))
+    if not fim:
+        return None
+    vagas = re.match(r"^([\d.]+\s+vagas?|Cadastro de reserva|Vagas)", bruto, re.I)
+    sal = re.search(r"até R\$\s*[\d.,]+", bruto)
+    link = m["url"]
+    return {
+        "id": "pci-" + slug(link.rsplit("/", 1)[-1])[:60],
+        "t": titulo, "org": orgao_de(titulo), "c": "", "y": tipo_de(titulo),
+        "lv": ler_niveis(partes[-1]) if partes else "", "esc": partes[-1] if partes else "",
+        "v": (vagas.group(1) if vagas and vagas.group(1).lower() != "vagas" else ""),
+        "sal": sal.group(0) if sal else "", "cargos": partes[1] if len(partes) >= 3 else "",
+        "i": ini, "f": fim, "u": link, "fonte": "PCI Concursos",
+    }
+
+
+# Órgãos nacionais acompanhados na aba Nacional: nome curto -> padrão no título
+ORGAOS = {
+    "Caixa": r"\bCaixa Econ[oô]mica|\bCaixa\b(?! Escolar)",
+    "Correios": r"\bCorreios\b",
+    "Banco do Brasil": r"\bBanco do Brasil\b",
+    "INSS": r"\bINSS\b",
+    "PRF": r"\bPRF\b|Pol[ií]cia Rodovi[aá]ria Federal",
+    "Polícia Federal": r"Pol[ií]cia Federal|^PF\b",
+    "Receita Federal": r"Receita Federal",
+    "IBGE": r"\bIBGE\b",
+    "CNU": r"\bCNU\b|Concurso Nacional Unificado|Concurso P[uú]blico Nacional Unificado",
+    "Petrobras": r"\bPetrobras\b",
+    "Banco Central": r"Banco Central|\bBACEN\b|\bBCB\b",
+    "BNDES": r"\bBNDES\b",
+    "Banco do Nordeste": r"Banco do Nordeste|\bBNB\b",
+    "Banco da Amazônia": r"Banco da Amaz[oô]nia|\bBASA\b",
+    "Forças Armadas": r"\bEx[ée]rcito\b|\bMarinha\b|\bAeron[aá]utica\b|\bFAB\b|\bEsSA\b|\bEsPCEx\b|\bEEAR\b",
+    "Ebserh": r"\bEbserh\b",
+    "Tribunais federais": r"\bSTF\b|\bSTJ\b|\bTST\b|\bTSE\b|\bSTM\b|\bTRF\d*\b|\bTRT\d*\b|\bTRE\b|\bTCU\b|\bCNJ\b",
+    "Institutos e universidades federais": r"\bIF[A-Z][A-Za-z]{0,6}\b|Instituto Federal|Universidade Federal|\bUF[A-Z]{2,5}\b|\bCEFET\b",
+    "MPU / DPU / AGU": r"\bMPU\b|\bMPF\b|\bDPU\b|\bAGU\b|\bCGU\b",
+    "Agências e autarquias": r"\bANAC\b|\bANATEL\b|\bANVISA\b|\bANS\b|\bANEEL\b|\bANP\b|\bANTT\b|\bIBAMA\b|\bICMBio\b|\bFUNAI\b|\bINCRA\b|\bCVM\b|\bSUSEP\b",
+    "Dataprev / Serpro": r"\bDataprev\b|\bSerpro\b",
+    "Embrapa": r"\bEmbrapa\b",
+    "Senado e Câmara": r"Senado Federal|C[aâ]mara dos Deputados",
+}
+
+
+def orgao_nacional(titulo: str) -> str | None:
+    for nome, padrao in ORGAOS.items():
+        if re.search(padrao, titulo):
+            return nome
+    return None
+
+
+def coletar_nacional() -> list[dict]:
+    """Seção Nacional do PCI + editais de órgãos federais listados em qualquer região."""
+    achados: dict[str, dict] = {}
+    for url in ("https://www.pciconcursos.com.br/concursos/nacional/", "https://www.pciconcursos.com.br/concursos/",
+                "https://www.pciconcursos.com.br/concursos/df/", "https://www.pciconcursos.com.br/concursos/mg/"):
+        pagina = baixar(url)
+        time.sleep(PAUSA)
+        if not pagina:
+            continue
+        for m in BLOCO.finditer(pagina):
+            if m["url"] in achados:
+                continue
+            titulo = html.unescape(m["titulo"]).strip()
+            org = orgao_nacional(titulo)
+            uf = texto(m["uf"])
+            if not org and (uf or "nacional/" not in url):
+                continue
+            it = ler_bloco(m)
+            if not it:
+                continue
+            it["nac"] = org or "Outros nacionais"
+            it["uf"] = uf
+            achados[m["url"]] = it
+    print(f"PCI nacional: {len(achados)} itens")
     return list(achados.values())
 
 
@@ -259,6 +333,8 @@ def main() -> None:
             antigo = {}
 
     novos = coletar_pci()
+    regionais = {x["u"] for x in novos}
+    novos += [x for x in coletar_nacional() if x["u"] not in regionais]
     if not novos and antigo:
         print("Nenhum item coletado; mantendo os dados anteriores.", file=sys.stderr)
 
@@ -298,7 +374,7 @@ def main() -> None:
     unicos = [x for x in unicos if x["u"] not in escondidos]
     for m in manual.get("editais", []):
         m = {**m, "fonte": m.get("fonte", "Cadastro manual")}
-        if m.get("u") and any(m["u"] == x["u"] for x in unicos):
+        if any((m.get("id") and m["id"] == x.get("id")) or (not m.get("id") and m.get("u") == x.get("u")) for x in unicos):
             continue
         unicos.append(m)
 
@@ -306,6 +382,7 @@ def main() -> None:
     dados = {
         "atualizado_em": dt.datetime.now(dt.timezone(dt.timedelta(hours=-3))).strftime("%Y-%m-%d %H:%M"),
         "cidades": CIDADES,
+        "orgaos": list(ORGAOS),
         "editais": unicos,
         "noticias": coletar_noticias(),
     }

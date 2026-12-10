@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Concursos Sete Lagoas e região</title>
-<meta name="claude:search" content="Buscador de concursos públicos, processos seletivos e estágios em Sete Lagoas e cidades vizinhas em Minas Gerais. A pessoa filtra por cidade, situação, tipo, nível escolar (fundamental, médio, técnico, superior) e distância, vê uma linha do tempo dos prazos de inscrição e provas, marca favoritos e adiciona editais próprios. Os dados são atualizados todo dia por um coletor automático. Parece um quadro de editais de diário oficial, em azul de lagoa com destaque laranja.">
+<meta name="claude:search" content="Buscador de concursos públicos, processos seletivos e estágios em Sete Lagoas e cidades vizinhas em Minas Gerais. A pessoa filtra por cidade, situação, tipo, nível escolar (fundamental, médio, técnico, superior) e distância, vê uma linha do tempo dos prazos de inscrição e provas, marca favoritos e adiciona editais próprios. Tem uma aba para a região e outra para concursos nacionais, como bancos federais, Correios, INSS e polícias. Os dados são atualizados todo dia por um coletor automático. Parece um quadro de editais de diário oficial, em azul de lagoa com destaque laranja.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -25,6 +25,11 @@ h1,h2,h3{font-family:"Libre Franklin",system-ui,sans-serif;letter-spacing:-.02em
 .top{background:var(--lake);color:#fff}
 .top h1{font-size:clamp(30px,4.6vw,48px);font-weight:800;text-wrap:balance;max-width:18ch}
 .top p{margin:10px 0 0;color:#cfe3f1;max-width:62ch}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 22px}
+.tab{font:700 16px "Source Sans 3",sans-serif;color:#d8e8f3;text-decoration:none;padding:9px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.25);min-height:44px;display:inline-flex;align-items:center}
+.tab:hover{background:rgba(255,255,255,.1)}
+.tab[aria-current=page]{background:#fff;color:var(--lake);border-color:#fff}
+.chip.dim{opacity:.6}
 .head{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;align-items:end}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(7.5em,1fr));gap:10px}
 .stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:10px;padding:10px 12px;text-align:left;color:#fff;font:inherit;cursor:pointer}
@@ -92,6 +97,7 @@ dialog::backdrop{background:rgba(5,20,30,.55)}
 <body>
 <header class="band top">
  <div class="wrap">
+  <nav class="tabs" aria-label="Abas"><a class="tab" href="#regiao" id="tab-reg">Sete Lagoas e região</a><a class="tab" href="#nacional" id="tab-nac">Nacional</a></nav>
   <div class="head">
    <div>
     <h1 id="headline">Concursos em Sete Lagoas e região</h1>
@@ -114,7 +120,7 @@ dialog::backdrop{background:rgba(5,20,30,.55)}
    <div><label for="fs">Situação</label><select id="fs"><option value="">Todas</option><option value="aberta">Inscrições abertas</option><option value="breve">Abre em breve</option><option value="prova">Prova marcada</option><option value="previsto">Previsto</option><option value="resultado">Em resultado</option><option value="encerrada">Encerrada</option></select></div>
    <div><label for="ft">Tipo</label><select id="ft"><option value="">Todos</option><option>Concurso público</option><option>Processo seletivo</option><option>Estágio / residência</option></select></div>
    <div><label for="fn">Nível escolar</label><select id="fn"><option value="">Todos</option><option value="F">Fundamental</option><option value="M">Médio</option><option value="T">Técnico</option><option value="S">Superior</option></select></div>
-   <div><label for="fk">Distância de Sete Lagoas</label><select id="fk"><option value="999">Qualquer</option><option value="15">Até 15 km</option><option value="40">Até 40 km</option><option value="60">Até 60 km</option></select></div>
+   <div id="fkbox"><label for="fk">Distância de Sete Lagoas</label><select id="fk"><option value="999">Qualquer</option><option value="15">Até 15 km</option><option value="40">Até 40 km</option><option value="60">Até 60 km</option></select></div>
   </div>
   <div class="chips" id="cities" aria-label="Filtrar por cidade"></div>
 
@@ -131,7 +137,7 @@ dialog::backdrop{background:rgba(5,20,30,.55)}
  </div>
 </main>
 
-<section class="band none">
+<section class="band none" id="noneband">
  <div class="wrap">
   <h2 style="font-size:24px">Cidades sem edital aberto agora</h2>
   <p class="foot" style="margin:6px 0 0">Nenhuma inscrição aberta, prevista ou com prova marcada nas fontes de hoje. Vale olhar o site da prefeitura ou o Diário Oficial dos Municípios Mineiros (AMM).</p>
@@ -182,12 +188,13 @@ const br=s=>{const d=pd(s);return d?d.toLocaleDateString("pt-BR",{day:"2-digit",
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 let mine=store.get("cslr-mine",[]);let favs=new Set(store.get("cslr-fav",[]));
 const LV={F:"Fundamental",M:"Médio",T:"Técnico",S:"Superior"};
-let st={q:"",s:"",t:"",n:"",k:999,city:"",fav:false};
+let st={q:"",s:"",t:"",n:"",k:999,city:"",org:"",fav:false};let VIEW="reg";let ORGS=[];
 const status=x=>{if(x.forced&&(!x.pd||T<=pd(x.pd)||!x.f))return x.forced;const i=pd(x.i),f=pd(x.f),p=pd(x.pd);
  if(!i&&!f)return"previsto";if(i&&T<i)return"breve";if(f&&T<=f)return"aberta";if(p&&T<=p)return x.px&&/prova/i.test(x.px)&&dd(p)>=0&&!/resultado final/i.test(x.px)?"prova":"resultado";return"encerrada"};
-const all=()=>BASE.concat(mine).map(x=>({...x,s:status(x),km:CITIES[x.c]??null}));
+const inView=x=>VIEW==="nac"?!!x.nac:(x.c in CITIES);
+const all=()=>BASE.concat(mine).filter(inView).map(x=>({...x,s:status(x),km:CITIES[x.c]??null}));
 const deadline=x=>{if(x.s==="aberta"){const n=dd(pd(x.f));return n===0?"Último dia hoje":n===1?"Termina amanhã":`Faltam ${n} dias`}if(x.s==="breve"){const n=dd(pd(x.i));return n===1?"Abre amanhã":`Abre em ${n} dias`}if(x.s==="prova"){const n=dd(pd(x.pd));return n===0?"Prova hoje":`Prova em ${n} dias`}return""};
-const match=x=>{if(st.s&&x.s!==st.s)return false;if(st.t&&x.y!==st.t)return false;if(st.n&&!(x.lv||"").includes(st.n))return false;if(st.city&&x.c!==st.city)return false;if(x.km!=null&&x.km>st.k)return false;if(st.fav&&!favs.has(x.id))return false;
+const match=x=>{if(st.s&&x.s!==st.s)return false;if(st.t&&x.y!==st.t)return false;if(st.n&&!(x.lv||"").includes(st.n))return false;if(VIEW==="reg"){if(st.city&&x.c!==st.city)return false;if(x.km!=null&&x.km>st.k)return false}else if(st.org&&x.nac!==st.org)return false;if(st.fav&&!favs.has(x.id))return false;
  if(st.q){const h=[x.t,x.org,x.c,x.banca,x.how,x.esc,x.v,x.sal,x.note,x.cargos].join(" ").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();for(const w of st.q.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().split(/\s+/).filter(Boolean))if(!h.includes(w))return false}return true};
 const card=x=>{const per=x.per?esc(x.per):(x.i||x.f)?`<span class="nw">${x.i?br(x.i):"?"}</span> a <span class="nw">${x.f?br(x.f):"?"}</span>`:"Datas a divulgar";
  const rows=[["Inscrições",per],x.px?["Próxima etapa",esc(x.px)]:null,x.v?["Vagas",esc(x.v)]:null,x.sal?["Salário",esc(x.sal)]:null,x.tax?["Taxa",esc(x.tax)]:null,x.banca?["Banca",esc(x.banca)]:null].filter(Boolean);
@@ -196,7 +203,7 @@ const card=x=>{const per=x.per?esc(x.per):(x.i||x.f)?`<span class="nw">${x.i?br(
  <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><span class="st s-${x.s}">${LBL[x.s]}</span>${dl?`<b style="font-size:15px">${dl}</b>`:""}</div>
  <h3>${esc(x.t)}</h3>${x.org&&!x.t.startsWith(x.org)?`<div class="org">${esc(x.org)}</div>`:""}
  <div class="lvs">${x.lv?[...x.lv].filter(c=>LV[c]).map(c=>`<span class="lv">${LV[c]}</span>`).join("")+(x.mpmg?"":""):`<span class="lv no">Nível ${x.esc&&!/conforme|vários/i.test(x.esc)?esc(x.esc):"não informado"}</span>`}${x.lv==="S"&&/curso/i.test(x.esc||"")?"<span>cursando</span>":""}</div>
- <div class="tags"><span class="tag">${esc(x.c)}${x.km?` · ${x.km} km`:""}</span><span class="tag">${esc(x.y)}</span>${x.mine?`<span class="tag">Adicionado por você</span>`:""}</div>
+ <div class="tags">${VIEW==="nac"?`<span class="tag">${esc(x.nac)}</span>${x.uf?`<span class="tag">${esc(x.uf)}</span>`:`<span class="tag">Nacional</span>`}`:`<span class="tag">${esc(x.c)}${x.km?` · ${x.km} km`:""}</span>`}<span class="tag">${esc(x.y)}</span>${x.mine?`<span class="tag">Adicionado por você</span>`:""}</div>
  <dl class="meta">${rows.map(r=>`<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join("")}</dl>
  ${x.cargos&&!/^vários cargos$/i.test(x.cargos)?`<div style="font-size:15px"><b>Cargos:</b> ${esc(x.cargos)}</div>`:""}${x.how?`<div style="font-size:15px">${esc(x.how)}</div>`:""}${x.note?`<div class="note">${esc(x.note)}</div>`:""}
  <div class="links">${u?`<a href="${esc(u)}" target="_blank" rel="noopener">Ver detalhes</a>`:`<span class="foot">Sem link confiável</span>`}${x.fonte?`<span class="foot">Fonte: ${esc(x.fonte)}</span>`:""}${u2?`<a href="${esc(u2)}" target="_blank" rel="noopener">Outra fonte</a>`:""}${x.mine?`<button class="del" data-del="${esc(x.id)}">Remover</button>`:""}</div></article>`};
@@ -205,14 +212,15 @@ const render=()=>{const A=all();const R=A.filter(match).sort((a,b)=>ORD[a.s]-ORD
  const n=k=>A.filter(x=>x.s===k).length;
  S.innerHTML=[["aberta","abertas agora"],["breve","abrem em breve"],["prova","provas marcadas"],["previsto","previstos"]].map(([k,l])=>`<button class="stat" data-s="${k}"><b>${n(k)}</b><span>${l}</span></button>`).join("");
  const cs=[...new Set(A.map(x=>x.c))].sort((a,b)=>(CITIES[a]??99)-(CITIES[b]??99));
- C.innerHTML=`<button class="chip" data-c="" aria-pressed="${!st.city}">Todas</button>`+cs.map(c=>`<button class="chip" data-c="${esc(c)}" aria-pressed="${st.city===c}">${esc(c)}<small>${A.filter(x=>x.c===c).length}</small></button>`).join("");
+ if(VIEW==="nac")C.innerHTML=`<button class="chip" data-o="" aria-pressed="${!st.org}">Todos</button>`+ORGS.map(o=>{const k=A.filter(x=>x.nac===o).length;return`<button class="chip${k?"":" dim"}" data-o="${esc(o)}" aria-pressed="${st.org===o}">${esc(o)}<small>${k}</small></button>`}).join("");else C.innerHTML=`<button class="chip" data-c="" aria-pressed="${!st.city}">Todas</button>`+cs.map(c=>`<button class="chip" data-c="${esc(c)}" aria-pressed="${st.city===c}">${esc(c)}<small>${A.filter(x=>x.c===c).length}</small></button>`).join("");
  document.getElementById("count").textContent=`${R.length} ${R.length===1?"edital":"editais"}`;
  const hid=st.n?A.filter(x=>!x.lv&&match({...x,lv:st.n})).length:0;const H=document.getElementById("hint");H.hidden=!hid;H.textContent=hid?`${hid} ${hid===1?"edital não informa":"editais não informam"} o nível e ${hid===1?"ficou oculto":"ficaram ocultos"}. Veja em "Todos".`:"";
- L.innerHTML=R.length?R.map(card).join(""):`<div class="empty">Nenhum edital com esses filtros. <button class="del" id="r2">Limpar filtros</button></div>`;
+ L.innerHTML=R.length?R.map(card).join(""):`<div class="empty">${VIEW==="nac"&&st.org?`Nenhum edital de ${esc(st.org)} nas fontes agora. O robô verifica de novo duas vezes por dia.`:"Nenhum edital com esses filtros."} <button class="del" id="r2">Limpar filtros</button></div>`;
  document.getElementById("favonly").setAttribute("aria-pressed",st.fav);document.getElementById("favonly").textContent=(st.fav?"★":"☆")+" Só favoritos";
  draw();store.set("cslr-filt",st)};
 const svg=document.getElementById("fig"),box=document.getElementById("figbox");
 const lab=x=>x.cargos&&!/^vários cargos$/i.test(x.cargos)?x.cargos:(x.org&&x.org!==x.t?x.org:x.t);
+const pre=x=>VIEW==="nac"?(x.uf||"Nacional"):x.c;
 const cut=(t,n)=>t.length>n?t.slice(0,n-1)+"…":t;
 const draw=()=>{const W=svg.clientWidth;if(!W||!BASE.length)return;const from=-14,to=28;
  const items=all().filter(x=>{const i=pd(x.i),f=pd(x.f),p=pd(x.pd);const a=i?dd(i):f?dd(f):null,b=f?dd(f):a;return(a!=null&&b>=from&&a<=to)||(p&&dd(p)>=from&&dd(p)<=to)}).filter(match).sort((a,b)=>(pd(a.i||a.f||a.pd))-(pd(b.i||b.f||b.pd)));
@@ -220,7 +228,7 @@ const draw=()=>{const W=svg.clientWidth;if(!W||!BASE.length)return;const from=-1
  const x0=lw+8,x1=W-14,X=d=>x0+(d-from)/(to-from)*(x1-x0);let s="";
  for(let d=from;d<=to;d+=7){const dt=new Date(T.getTime()+d*DAY);s+=`<line x1="${X(d)}" x2="${X(d)}" y1="${top-6}" y2="${H}" stroke="rgba(255,255,255,.15)"/><text x="${X(d)}" y="14" text-anchor="middle">${dt.toLocaleDateString("pt-BR",{day:"2-digit",month:"2-digit"})}</text>`}
  items.forEach((x,k)=>{const y=top+k*rh+(narrow?16:6);const i=pd(x.i),f=pd(x.f),p=pd(x.pd);
-  if(narrow)s+=`<text x="${x0}" y="${y-4}">${esc(cut(x.c+" · "+lab(x),Math.floor(W/7.2)))}</text>`;else s+=`<text x="${lw}" y="${y+10}" text-anchor="end">${esc(cut(x.c+" · "+lab(x),Math.floor(lw/6.6)))}</text>`;
+  if(narrow)s+=`<text x="${x0}" y="${y-4}">${esc(cut(pre(x)+" · "+lab(x),Math.floor(W/7.2)))}</text>`;else s+=`<text x="${lw}" y="${y+10}" text-anchor="end">${esc(cut(pre(x)+" · "+lab(x),Math.floor(lw/6.6)))}</text>`;
   if(f){const a=Math.max(from,i?dd(i):dd(f)),b=Math.min(to,dd(f)+1);if(b>a)s+=`<rect x="${X(a)}" y="${y+2}" width="${Math.max(4,X(b)-X(a))}" height="11" rx="3" fill="#ff8a3d"/>`}
   if(p&&dd(p)>=from&&dd(p)<=to)s+=`<circle cx="${X(dd(p)+.5)}" cy="${y+7.5}" r="5.5" fill="#4cc38a" stroke="#0b4f7c" stroke-width="2"/>`});
  if(!items.length)s+=`<text x="${W/2}" y="${H/2}" text-anchor="middle">Nenhum prazo nesse período com os filtros atuais</text>`;
@@ -231,14 +239,15 @@ const saved=store.get("cslr-filt",null);if(saved)st={...st,...saved};
 const fn=document.getElementById("fn"),q=document.getElementById("q"),fs=document.getElementById("fs"),ft=document.getElementById("ft"),fk=document.getElementById("fk");
 const sync=()=>{fn.value=st.n||"";q.value=st.q;fs.value=st.s;ft.value=st.t;fk.value=String(st.k)};sync();
 q.addEventListener("input",()=>{st.q=q.value;render()});fs.addEventListener("change",()=>{st.s=fs.value;render()});ft.addEventListener("change",()=>{st.t=ft.value;render()});fn.addEventListener("change",()=>{st.n=fn.value;render()});fk.addEventListener("change",()=>{st.k=+fk.value;render()});
-const reset=()=>{st={q:"",s:"",t:"",n:"",k:999,city:"",fav:false};sync();render()};
+const reset=()=>{st={q:"",s:"",t:"",n:"",k:999,city:"",org:"",fav:false};sync();render()};
 document.getElementById("reset").addEventListener("click",reset);
 document.getElementById("favonly").addEventListener("click",()=>{st.fav=!st.fav;render()});
-document.addEventListener("click",e=>{const b=e.target.closest("[data-fav],[data-del],[data-c],[data-s],#r2");if(!b)return;
+document.addEventListener("click",e=>{const b=e.target.closest("[data-fav],[data-del],[data-c],[data-o],[data-s],#r2");if(!b)return;
  if(b.id==="r2")return reset();
  if(b.dataset.fav!=null){const id=b.dataset.fav;favs.has(id)?favs.delete(id):favs.add(id);store.set("cslr-fav",[...favs])}
  else if(b.dataset.del!=null){mine=mine.filter(x=>x.id!==b.dataset.del);store.set("cslr-mine",mine)}
  else if(b.dataset.c!=null){st.city=b.dataset.c}
+ else if(b.dataset.o!=null){st.org=b.dataset.o}
  else if(b.dataset.s!=null){st.s=st.s===b.dataset.s?"":b.dataset.s;sync()}
  render()});
 const dlg=document.getElementById("dlg"),frm=document.getElementById("frm");
@@ -253,9 +262,18 @@ const extras=()=>{const A=all();const ativos=new Set(A.filter(x=>["aberta","brev
  document.getElementById("news").innerHTML=NEWS.map(n=>/^https?:\/\//.test(n.u)?`<li><a href="${esc(n.u)}" target="_blank" rel="noopener">${esc(n.t)}</a></li>`:"").join("");
  document.getElementById("upd").textContent=UPD?`Dados atualizados em ${UPD.slice(8,10)}/${UPD.slice(5,7)}/${UPD.slice(0,4)} às ${UPD.slice(11)}.`:"";
  document.getElementById("a-c").innerHTML=Object.keys(CITIES).map(c=>`<option>${esc(c)}</option>`).join("")};
+const route=()=>{VIEW=location.hash==="#nacional"?"nac":"reg";const nac=VIEW==="nac";
+ document.getElementById("tab-reg").setAttribute("aria-current",nac?"false":"page");document.getElementById("tab-nac").setAttribute("aria-current",nac?"page":"false");
+ document.getElementById("headline").textContent=nac?"Concursos nacionais":"Concursos em Sete Lagoas e região";
+ document.getElementById("sub").textContent=nac?"Caixa, Correios, Banco do Brasil, INSS, PRF, Polícia Federal, IBGE, tribunais, institutos federais e outros órgãos de todo o país, atualizados todo dia.":"Concursos, processos seletivos e estágios num raio de cerca de 90 km de Sete Lagoas, atualizados todo dia.";
+ document.getElementById("fkbox").hidden=nac;document.getElementById("add").hidden=nac;document.getElementById("noneband").hidden=nac;
+ document.getElementById("cities").setAttribute("aria-label",nac?"Filtrar por órgão":"Filtrar por cidade");
+ document.title=nac?"Concursos nacionais":"Concursos Sete Lagoas e região";
+ if(BASE.length){extras();render()}};
+window.addEventListener("hashchange",route);
 L.innerHTML=`<div class="empty">Carregando editais…</div>`;
-fetch("dados.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
- CITIES=d.cidades||{};BASE=(d.editais||[]).map(x=>({...x,id:x.id||x.u}));NEWS=d.noticias||[];UPD=d.atualizado_em||"";extras();render()
+fetch("dados.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
+ CITIES=d.cidades||{};BASE=(d.editais||[]).map(x=>({...x,id:x.id||x.u}));NEWS=d.noticias||[];ORGS=d.orgaos||[];UPD=d.atualizado_em||"";route()
 }).catch(()=>{L.innerHTML=`<div class="empty">Não foi possível carregar os dados agora. Tente recarregar a página.</div>`;document.getElementById("upd").textContent=""});
 }
 </script>
