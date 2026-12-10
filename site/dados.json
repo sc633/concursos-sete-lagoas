@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-10 18:46",
+ "atualizado_em": "2026-12-10 18:54",
  "cidades": {
   "Sete Lagoas": 0,
   "Prudente de Morais": 13,
@@ -220,12 +220,12 @@
    "u": "https://www.pciconcursos.com.br/noticias/fumep-de-sete-lagoas-mg-retifica-concurso-publico-para-diversos-niveis-de-escolaridade",
    "fonte": "PCI Concursos",
    "detalhado": true,
+   "banca": "Fundep",
    "pd": "2026-12-20",
    "px": "Prova 20/12",
    "tax": "R$ 60,00",
    "resumo": "Oportunidades abrangem níveis fundamental, médio, técnico e superior com ganhos que podem chegar a R$ 2.530,56 mais gratificações. A seleção inclui provas objetivas, redação e análise de títulos.",
    "visto_em": "2026-12-10",
-   "banca": "Fundep",
    "note": "Retificação elevou as vagas para 41 em algumas fontes."
   },
   {
@@ -469,10 +469,10 @@
    "f": "2026-08-10",
    "u": "https://www.pciconcursos.com.br/noticias/saae-de-sete-lagoas-mg-abre-processo-seletivo-para-diversos-cargos",
    "fonte": "PCI Concursos",
-   "visto_em": "2026-12-10",
    "banca": "Instituto IMESO",
    "pd": "2026-09-20",
-   "px": "Prova 20/09"
+   "px": "Prova 20/09",
+   "visto_em": "2026-12-10"
   },
   {
    "id": "pci-prefeitura-de-curvelo-mg-abre-processo-seletivo-para-vagas-n",
@@ -557,10 +557,10 @@
    "f": "2026-07-07",
    "u": "https://www.pciconcursos.com.br/noticias/prefeitura-de-matozinhos-mg-abre-concurso-publico-com-salario-de-4-2-mil",
    "fonte": "PCI Concursos",
-   "visto_em": "2026-12-10",
    "banca": "IBGP",
    "pd": "2026-08-02",
-   "px": "Prova 02/08"
+   "px": "Prova 02/08",
+   "visto_em": "2026-12-10"
   },
   {
    "id": "pci-prefeitura-de-curvelo-mg-abre-processo-seletivo-para-orienta",
