@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-10 19:20",
+ "atualizado_em": "2026-12-11 23:19",
  "cidades": {
   "Sete Lagoas": 0,
   "Prudente de Morais": 13,
@@ -270,6 +270,28 @@
    "visto_em": "2026-12-10"
   },
   {
+   "id": "pci-ifpe-pe-abre-selecao-com-10-vagas-e-reserva-para-tutores-da-",
+   "t": "IFPE - PE abre seleção com 10 vagas e reserva para tutores da UAB",
+   "org": "IFPE - PE abre seleção com 10 vagas e reserva para tutores da UAB",
+   "c": "",
+   "y": "Processo seletivo",
+   "lv": "S",
+   "esc": "Superior",
+   "v": "10 vagas",
+   "sal": "até R$ 1.100,00",
+   "cargos": "Tutor",
+   "i": "",
+   "f": "2026-12-15",
+   "u": "https://www.pciconcursos.com.br/noticias/ifpe-pe-abre-selecao-com-10-vagas-e-reserva-para-tutores-da-uab",
+   "fonte": "PCI Concursos",
+   "nac": "Institutos e universidades federais",
+   "uf": "",
+   "visto_em": "2026-12-12",
+   "detalhado": true,
+   "resumo": "Oportunidades para graduados com pós-graduação em 11 polos diferentes para atuação presencial de 20 horas semanais. Seleção será por análise curricular com remuneração de R$ 1.100,00 via bolsa mensal.",
+   "tax": "R$ 30,00."
+  },
+  {
    "id": "pci-saa-ms-abre-processo-seletivo-com-salarios-de-ate-10354",
    "t": "SAA MS abre processo seletivo com salários de até R$ 10.354,29",
    "org": "SAA MS abre processo seletivo com salários de até R$ 10.354,29",
@@ -290,6 +312,27 @@
    "tax": "R$ 60,00",
    "resumo": "Oportunidade para profissionais de nível superior em diversas áreas como gestão, tecnologia e engenharia. A seleção conta com provas objetivas e de títulos para preenchimento imediato e reserva.",
    "visto_em": "2026-12-10"
+  },
+  {
+   "id": "pci-ufal-al-abre-selecao-para-bolsistas-com-20-vagas-e-cadastro-",
+   "t": "UFAL - AL abre seleção para bolsistas com 20 vagas e cadastro reserva no Ctec/Paespe",
+   "org": "UFAL - AL abre seleção para bolsistas com 20 vagas e cadastro reserva no Ctec/Paespe",
+   "c": "",
+   "y": "Processo seletivo",
+   "lv": "S",
+   "esc": "Superior",
+   "v": "20 vagas",
+   "sal": "até R$ 700,00",
+   "cargos": "Instrutor",
+   "i": "",
+   "f": "2026-12-13",
+   "u": "https://www.pciconcursos.com.br/noticias/ufal-al-abre-selecao-para-bolsistas-com-20-vagas-e-cadastro-reserva-no-ctec-paespe",
+   "fonte": "PCI Concursos",
+   "nac": "Institutos e universidades federais",
+   "uf": "AL",
+   "visto_em": "2026-12-12",
+   "detalhado": true,
+   "resumo": "Estudantes de graduação presencial podem concorrer a 20 vagas de instrutor com remuneração de R$ 700,00 e jornada semanal de 20 horas. A seleção inclui análise curricular e etapa de arguição presencial para os candidatos."
   },
   {
    "id": "pci-prefeitura-de-fortuna-de-minas-mg-abre-processo-seletivo-par",
@@ -1210,23 +1253,6 @@
    "i": "",
    "f": "2025-11-20",
    "u": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jequitiba-mg-abre-sete-vagas-em-novo-processo-seletivo",
-   "fonte": "PCI Concursos",
-   "visto_em": "2026-12-10"
-  },
-  {
-   "id": "pci-prefeitura-de-curvelo-mg-publica-edital-de-processo-seletivo",
-   "t": "Prefeitura de Curvelo - MG publica edital de Processo Seletivo para cargos de níveis médio e superior",
-   "org": "Prefeitura de Curvelo",
-   "c": "Curvelo",
-   "y": "Processo seletivo",
-   "lv": "MS",
-   "esc": "Médio / Superior",
-   "v": "13 vagas",
-   "sal": "até R$ 3148,60",
-   "cargos": "Vários Cargos",
-   "i": "",
-   "f": "2025-11-05",
-   "u": "https://www.pciconcursos.com.br/noticias/prefeitura-de-curvelo-mg-publica-edital-de-processo-seletivo-para-cargos-de-niveis-medio-e-superior",
    "fonte": "PCI Concursos",
    "visto_em": "2026-12-10"
   }
