@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-11 23:19",
+ "atualizado_em": "2026-12-12 22:02",
  "cidades": {
   "Sete Lagoas": 0,
   "Prudente de Morais": 13,
@@ -246,6 +246,25 @@
    "visto_em": "2026-12-10"
   },
   {
+   "id": "pci-prefeitura-de-pedro-leopoldo-mg-abre-processo-seletivo-na-ar",
+   "t": "Prefeitura de Pedro Leopoldo - MG abre processo seletivo na área da educação",
+   "org": "Prefeitura de Pedro Leopoldo",
+   "c": "Pedro Leopoldo",
+   "y": "Processo seletivo",
+   "lv": "FMS",
+   "esc": "Fundamental / Médio / Superior",
+   "v": "",
+   "sal": "até R$ 3.865,22",
+   "cargos": "Vários Cargos",
+   "i": "",
+   "f": "2026-12-18",
+   "u": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pedro-leopoldo-mg-abre-processo-seletivo-na-area-da-educacao",
+   "fonte": "PCI Concursos",
+   "visto_em": "2026-12-13",
+   "detalhado": true,
+   "resumo": "Oportunidade para profissionais de níveis fundamental, médio e superior com salários de até R$ 3.865,22. A seleção ocorre por prova de títulos para diversas funções e visa o atendimento das demandas educacionais para o exercício de 2027."
+  },
+  {
    "id": "pci-associacao-das-pioneiras-sociais-abre-processo-seletivo-para",
    "t": "Associação das Pioneiras Sociais abre processo seletivo para analista de tecnologia da informação",
    "org": "Associação das Pioneiras Sociais abre processo seletivo para analista de tecnologia da informação",
@@ -286,10 +305,10 @@
    "fonte": "PCI Concursos",
    "nac": "Institutos e universidades federais",
    "uf": "",
-   "visto_em": "2026-12-12",
    "detalhado": true,
+   "tax": "R$ 30,00.",
    "resumo": "Oportunidades para graduados com pós-graduação em 11 polos diferentes para atuação presencial de 20 horas semanais. Seleção será por análise curricular com remuneração de R$ 1.100,00 via bolsa mensal.",
-   "tax": "R$ 30,00."
+   "visto_em": "2026-12-12"
   },
   {
    "id": "pci-saa-ms-abre-processo-seletivo-com-salarios-de-ate-10354",
@@ -330,9 +349,9 @@
    "fonte": "PCI Concursos",
    "nac": "Institutos e universidades federais",
    "uf": "AL",
-   "visto_em": "2026-12-12",
    "detalhado": true,
-   "resumo": "Estudantes de graduação presencial podem concorrer a 20 vagas de instrutor com remuneração de R$ 700,00 e jornada semanal de 20 horas. A seleção inclui análise curricular e etapa de arguição presencial para os candidatos."
+   "resumo": "Estudantes de graduação presencial podem concorrer a 20 vagas de instrutor com remuneração de R$ 700,00 e jornada semanal de 20 horas. A seleção inclui análise curricular e etapa de arguição presencial para os candidatos.",
+   "visto_em": "2026-12-12"
   },
   {
    "id": "pci-prefeitura-de-fortuna-de-minas-mg-abre-processo-seletivo-par",
