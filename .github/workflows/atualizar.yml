@@ -2,7 +2,10 @@ name: Atualizar concursos
 
 on:
   schedule:
-    - cron: "0 9,21 * * *"   # 06:00 e 18:00 no horário de Brasília
+    # O GitHub atrasa ou pula horários cheios; por isso três tentativas em minutos quebrados
+    - cron: "23 8 * * *"     # 05:23 em Brasília
+    - cron: "37 14 * * *"    # 11:37
+    - cron: "47 20 * * *"    # 17:47
   workflow_dispatch: {}      # botão "Run workflow" para rodar na hora
   push:
     branches: [main]
@@ -27,6 +30,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Testar a leitura de datas
+        run: python coletor/testes.py
+
       - name: Coletar editais
         run: python coletor/coletar.py
 
@@ -34,7 +40,7 @@ jobs:
         run: |
           git config user.name "robo-concursos"
           git config user.email "robo-concursos@users.noreply.github.com"
-          git add site/dados.json
+          git add site/dados.json coletor/estado.json
           git diff --cached --quiet || git commit -m "Atualiza editais $(date -u +%Y-%m-%d)"
           git push
 

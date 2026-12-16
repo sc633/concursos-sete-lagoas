@@ -1,11 +1,13 @@
 # Concursos em Sete Lagoas e região
 
-Site que reúne concursos, processos seletivos e estágios de Sete Lagoas e de 16 cidades vizinhas. Um robô atualiza os dados duas vezes por dia (6h e 18h) e o site é publicado de graça no GitHub Pages.
+Site que reúne concursos, processos seletivos e estágios de Sete Lagoas e de 16 cidades vizinhas. Tem também uma aba com os principais concursos nacionais. Um robô atualiza os dados todo dia e o site é publicado de graça no GitHub Pages.
 
 ## Como funciona
 
 ```
-coletor/coletar.py      robô: lê o PCI Concursos (página de cada cidade) e as notícias do SeteLagoas.com.br
+coletor/coletar.py      robô: lê o PCI Concursos, os previstos da Folha Dirigida e as notícias do SeteLagoas.com.br
+coletor/testes.py       confere se o robô lê datas e taxas direito
+coletor/estado.json     memória do robô (não edite à mão)
 site/manual.json        editais e correções que você cadastra à mão
 site/dados.json         resultado gerado pelo robô (não edite à mão)
 site/index.html         o site, que lê dados.json
@@ -25,7 +27,7 @@ O robô junta três coisas: o que coletou agora, o que já tinha coletado antes 
 6. Vá na aba **Actions**, abra **Atualizar concursos** e clique em **Run workflow**.
 7. Em 1 ou 2 minutos o site estará em `https://SEU-USUARIO.github.io/concursos-sete-lagoas/`.
 
-Depois disso, o robô roda sozinho todo dia. Para forçar uma atualização, repita o passo 6.
+Depois disso, o robô roda sozinho. Há três horários por dia, mas o GitHub costuma atrasar horas ou pular alguns, então conte com uma atualização por dia. Para forçar uma atualização, repita o passo 6.
 
 ### Domínio próprio (opcional)
 Registre um domínio, por exemplo no Registro.br (cerca de R$ 40/ano). Em **Settings > Pages > Custom domain**, informe o domínio e siga as instruções de DNS do GitHub.
@@ -35,7 +37,7 @@ Registre um domínio, por exemplo no Registro.br (cerca de R$ 40/ano). Em **Sett
 Edite `site/manual.json` direto no GitHub (abra o arquivo e clique no lápis). O site é republicado quando você salva.
 
 - **editais**: editais que o robô não encontra, como os que só saem no site da prefeitura.
-- **ajustes**: completa ou corrige um edital coletado. A chave é o link do PCI. Exemplo:
+- **ajustes**: completa ou corrige um edital coletado. A chave é o link da notícia ou o `id` do edital em `dados.json`. Exemplo:
   ```json
   "https://www.pciconcursos.com.br/noticias/...": {"banca": "IBGP", "pd": "2027-02-14", "px": "Prova 14/02"}
   ```
@@ -58,5 +60,5 @@ Depois abra http://localhost:8000.
 
 - O PCI Concursos é um agregador. Datas e valores podem mudar por retificação, então confirme sempre no edital oficial.
 - A data da prova e a taxa vêm de uma leitura automática do texto da notícia e podem falhar. Corrija em `ajustes` quando precisar.
-- Se o PCI mudar o layout das páginas, o robô para de achar editais novos e mantém os dados anteriores. A aba Actions mostra quantos itens foram coletados por cidade.
+- Se o PCI mudar o layout das páginas, a execução falha na aba Actions, o GitHub avisa por e-mail e o site mantém os dados anteriores. Depois de 3 dias sem atualizar, o site mostra um aviso.
 - O robô espera 1,5 segundo entre pedidos e lê poucas páginas por execução, para não sobrecarregar os sites.
