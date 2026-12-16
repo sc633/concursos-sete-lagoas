@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-15 22:20",
+ "atualizado_em": "2026-12-16 15:59",
  "cidades": {
   "Sete Lagoas": 0,
   "Prudente de Morais": 13,
@@ -47,6 +47,27 @@
   "Outros nacionais"
  ],
  "editais": [
+  {
+   "id": "pci-trt-23-mt-abre-concurso-para-cadastro-reserva-de-analistas-e-tecnicos-judiciarios",
+   "t": "TRT-23 - MT abre concurso para cadastro reserva de analistas e técnicos judiciários",
+   "org": "TRT-23",
+   "c": "",
+   "y": "Concurso público",
+   "lv": "S",
+   "esc": "Superior",
+   "v": "",
+   "sal": "até R$ 16.040,88",
+   "cargos": "Analista Judiciário, Técnico Judiciário",
+   "i": "2027-01-11",
+   "f": "2027-02-12",
+   "u": "https://www.pciconcursos.com.br/noticias/trt-23-mt-abre-concurso-para-cadastro-reserva-de-analistas-e-tecnicos-judiciarios",
+   "fonte": "PCI Concursos",
+   "nac": "Tribunais federais",
+   "uf": "MT",
+   "pd": "2027-05-16",
+   "px": "Prova 16/05",
+   "tax": "R$ 100,00 a R$ 120,00"
+  },
   {
    "id": "pci-ifpr-pr-abre-selecao-para-interpretes-de-libras-e-cuidadores",
    "t": "IFPR - PR abre seleção para intérpretes de Libras e cuidadores",
@@ -122,10 +143,10 @@
    "fonte": "PCI Concursos",
    "nac": "Forças Armadas",
    "uf": "SP",
+   "site": "ingresso.eear.fab.mil.br",
    "pd": "2027-04-11",
    "px": "Prova 11/04",
-   "tax": "R$ 100,00",
-   "site": "ingresso.eear.fab.mil.br"
+   "tax": "R$ 100,00"
   },
   {
    "id": "pci-agsus-brasil-processo-seletivo-oferece-500-vagas-imediatas-para-medicos-com-salarios-de-15750",
@@ -144,10 +165,10 @@
    "fonte": "PCI Concursos",
    "nac": "Outros nacionais",
    "uf": "",
+   "site": "www.avalia.org.br",
    "pd": "2027-01-24",
    "px": "Prova 24/01",
-   "tax": "R$ 350,00",
-   "site": "www.avalia.org.br"
+   "tax": "R$ 350,00"
   },
   {
    "id": "pci-ifsp-abre-concurso-publico-para-cargos-tecnico-administrativos",
@@ -166,8 +187,8 @@
    "fonte": "PCI Concursos",
    "nac": "Institutos e universidades federais",
    "uf": "SP",
-   "tax": "R$ 120,00 a R$ 150,00",
-   "site": "concursopublico.ifsp.edu.br"
+   "site": "concursopublico.ifsp.edu.br",
+   "tax": "R$ 120,00 a R$ 150,00"
   },
   {
    "id": "pci-ifg-go-abre-concurso-publico-para-tecnicos-administrativos-em-educacao",
@@ -186,10 +207,10 @@
    "fonte": "PCI Concursos",
    "nac": "Institutos e universidades federais",
    "uf": "GO",
+   "site": "www.institutoaocp.org.br",
    "pd": "2027-02-14",
    "px": "Prova 14/02",
-   "tax": "R$ 140,00 a R$ 180,00",
-   "site": "www.institutoaocp.org.br"
+   "tax": "R$ 140,00 a R$ 180,00"
   },
   {
    "id": "pci-prefeitura-de-curvelo-mg-abre-vagas-para-secretaria-de-educacao",
@@ -339,8 +360,8 @@
    "fonte": "PCI Concursos",
    "nac": "Institutos e universidades federais",
    "uf": "",
-   "tax": "R$ 30,00",
-   "site": "selecoes.ead.ifpe.edu.br"
+   "site": "selecoes.ead.ifpe.edu.br",
+   "tax": "R$ 30,00"
   },
   {
    "id": "pci-ufal-al-abre-selecao-para-bolsistas-com-20-vagas-e-cadastro-",
@@ -517,10 +538,10 @@
    "f": "2026-11-18",
    "u": "https://www.pciconcursos.com.br/noticias/fumep-de-sete-lagoas-mg-retifica-concurso-publico-para-diversos-niveis-de-escolaridade",
    "fonte": "PCI Concursos",
+   "site": "www.gestaodeconcursos.com.br",
    "pd": "2026-12-20",
    "px": "Prova 20/12",
    "tax": "R$ 60,00 a R$ 80,00",
-   "site": "www.gestaodeconcursos.com.br",
    "banca": "Fundep",
    "note": "Retificação elevou as vagas para 41 em algumas fontes."
   },
