@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-17 20:53",
+ "atualizado_em": "2026-12-18 12:07",
  "cidades": {
   "Sete Lagoas": 0,
   "Prudente de Morais": 13,
@@ -48,6 +48,27 @@
  ],
  "editais": [
   {
+   "id": "pci-marinha-do-brasil-sspm-abre-concurso-com-1000-vagas-para-escolas-de-aprendizes-marinheiros",
+   "t": "Marinha do Brasil - SSPM abre concurso com 1.000 vagas para Escolas de Aprendizes-Marinheiros",
+   "org": "Marinha do Brasil - SSPM abre concurso com 1.000 vagas para Escolas de Aprendizes-Marinheiros",
+   "c": "",
+   "y": "Concurso público",
+   "lv": "M",
+   "esc": "Ensino Médio",
+   "v": "1000 vagas",
+   "sal": "até R$ 2.505,10",
+   "cargos": "Militar da ativa",
+   "i": "2027-01-25",
+   "f": "2027-02-24",
+   "u": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-sspm-abre-concurso-com-1000-vagas-para-escolas-de-aprendizes-marinheiros",
+   "fonte": "PCI Concursos",
+   "nac": "Forças Armadas",
+   "uf": "",
+   "pd": "2027-04-25",
+   "px": "Prova 25/04",
+   "tax": "R$ 56,00"
+  },
+  {
    "id": "pci-trt-23-mt-abre-concurso-para-cadastro-reserva-de-analistas-e-tecnicos-judiciarios",
    "t": "TRT-23 - MT abre concurso para cadastro reserva de analistas e técnicos judiciários",
    "org": "TRT-23",
@@ -67,6 +88,27 @@
    "pd": "2027-05-16",
    "px": "Prova 16/05",
    "tax": "R$ 100,00 a R$ 120,00"
+  },
+  {
+   "id": "pci-receita-federal-do-brasil-concurso-abre-146-vagas-para-auditor-e-analista-com-salarios-de-ate-22921",
+   "t": "Receita Federal do Brasil - Concurso abre 146 vagas para Auditor e Analista com salários de até R$ 22.921,71",
+   "org": "Receita Federal do Brasil - Concurso abre 146 vagas para Auditor e Analista com salários de até R$ 22.921,71",
+   "c": "",
+   "y": "Concurso público",
+   "lv": "S",
+   "esc": "Superior",
+   "v": "146 vagas",
+   "sal": "até R$ 22.921,71",
+   "cargos": "Auditor-Fiscal da Receita Federal do Brasil, Analista-Tributário da Receita Federal do Brasil",
+   "i": "2026-12-21",
+   "f": "2027-02-04",
+   "u": "https://www.pciconcursos.com.br/noticias/receita-federal-do-brasil-concurso-abre-146-vagas-para-auditor-e-analista-com-salarios-de-ate-22921",
+   "fonte": "PCI Concursos",
+   "nac": "Receita Federal",
+   "uf": "",
+   "pd": "2027-03-21",
+   "px": "Prova 21/03",
+   "tax": "R$ 130,00 a R$ 230,00"
   },
   {
    "id": "pci-ifpr-pr-abre-selecao-para-interpretes-de-libras-e-cuidadores",
@@ -143,10 +185,10 @@
    "fonte": "PCI Concursos",
    "nac": "Forças Armadas",
    "uf": "SP",
+   "site": "ingresso.eear.fab.mil.br",
    "pd": "2027-04-11",
    "px": "Prova 11/04",
-   "tax": "R$ 100,00",
-   "site": "ingresso.eear.fab.mil.br"
+   "tax": "R$ 100,00"
   },
   {
    "id": "pci-agsus-brasil-processo-seletivo-oferece-500-vagas-imediatas-para-medicos-com-salarios-de-15750",
@@ -161,14 +203,14 @@
    "cargos": "Médico",
    "i": "2026-12-15",
    "f": "2027-01-04",
-   "u": "https://www.pciconcursos.com.br/noticias/agsus-brasil-processo-seletivo-oferece-500-vagas-imediatas-para-medicos-com-salarios-de-15750",
+   "u": "https://www.pciconcursos.com.br/noticias/agsus-brasil-processo-seletivo-oferece-500-vagas-imediatas-para-medicos-com-salarios-de-17269",
    "fonte": "PCI Concursos",
    "nac": "Outros nacionais",
    "uf": "",
+   "site": "www.avalia.org.br",
    "pd": "2027-01-24",
    "px": "Prova 24/01",
-   "tax": "R$ 350,00",
-   "site": "www.avalia.org.br"
+   "tax": "R$ 350,00"
   },
   {
    "id": "pci-ifsp-abre-concurso-publico-para-cargos-tecnico-administrativos",
@@ -187,8 +229,29 @@
    "fonte": "PCI Concursos",
    "nac": "Institutos e universidades federais",
    "uf": "SP",
-   "tax": "R$ 120,00 a R$ 150,00",
-   "site": "concursopublico.ifsp.edu.br"
+   "site": "concursopublico.ifsp.edu.br",
+   "tax": "R$ 120,00 a R$ 150,00"
+  },
+  {
+   "id": "pci-ifto-to-abre-selecao-com-31-vagas-para-profissionais-de-aee-e-libras",
+   "t": "IFTO - TO abre seleção com 31 vagas para profissionais de AEE e Libras",
+   "org": "IFTO",
+   "c": "",
+   "y": "Processo seletivo",
+   "lv": "TS",
+   "esc": "Técnico / Superior",
+   "v": "31 vagas",
+   "sal": "até R$ 2.825,00",
+   "cargos": "Vários Cargos",
+   "i": "2026-12-23",
+   "f": "2026-12-30",
+   "u": "https://www.pciconcursos.com.br/noticias/ifto-to-abre-selecao-com-31-vagas-para-profissionais-de-aee-e-libras",
+   "fonte": "PCI Concursos",
+   "nac": "Institutos e universidades federais",
+   "uf": "TO",
+   "tax": "Gratuita",
+   "pd": "2027-01-12",
+   "px": "Prova 12/01"
   },
   {
    "id": "pci-ifg-go-abre-concurso-publico-para-tecnicos-administrativos-em-educacao",
@@ -207,10 +270,10 @@
    "fonte": "PCI Concursos",
    "nac": "Institutos e universidades federais",
    "uf": "GO",
+   "site": "www.institutoaocp.org.br",
    "pd": "2027-02-14",
    "px": "Prova 14/02",
-   "tax": "R$ 140,00 a R$ 180,00",
-   "site": "www.institutoaocp.org.br"
+   "tax": "R$ 140,00 a R$ 180,00"
   },
   {
    "id": "pci-prefeitura-de-curvelo-mg-abre-vagas-para-secretaria-de-educacao",
@@ -538,10 +601,10 @@
    "f": "2026-11-18",
    "u": "https://www.pciconcursos.com.br/noticias/fumep-de-sete-lagoas-mg-retifica-concurso-publico-para-diversos-niveis-de-escolaridade",
    "fonte": "PCI Concursos",
+   "site": "www.gestaodeconcursos.com.br",
    "pd": "2026-12-20",
    "px": "Prova 20/12",
    "tax": "R$ 60,00 a R$ 80,00",
-   "site": "www.gestaodeconcursos.com.br",
    "banca": "Fundep",
    "note": "Retificação elevou as vagas para 41 em algumas fontes."
   },
