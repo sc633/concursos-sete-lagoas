@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-18 12:07",
+ "atualizado_em": "2026-12-18 16:15",
  "cidades": {
   "Sete Lagoas": 0,
   "Prudente de Morais": 13,
@@ -185,21 +185,21 @@
    "fonte": "PCI Concursos",
    "nac": "Forças Armadas",
    "uf": "SP",
-   "site": "ingresso.eear.fab.mil.br",
    "pd": "2027-04-11",
    "px": "Prova 11/04",
-   "tax": "R$ 100,00"
+   "tax": "R$ 100,00",
+   "site": "ingresso.eear.fab.mil.br"
   },
   {
-   "id": "pci-agsus-brasil-processo-seletivo-oferece-500-vagas-imediatas-para-medicos-com-salarios-de-15750",
-   "t": "AgSUS - Brasil: processo seletivo oferece 500 vagas imediatas para médicos com salários de R$ 15.750,00",
-   "org": "AgSUS - Brasil: processo seletivo oferece 500 vagas imediatas para médicos com salários de R$ 15.750,00",
+   "id": "pci-agsus-brasil-processo-seletivo-oferece-500-vagas-imediatas-para-medicos-com-salarios-de-17269",
+   "t": "AgSUS - Brasil: processo seletivo oferece 500 vagas imediatas para médicos com salários de R$ 17.269,66",
+   "org": "AgSUS - Brasil: processo seletivo oferece 500 vagas imediatas para médicos com salários de R$ 17.269,66",
    "c": "",
    "y": "Processo seletivo",
    "lv": "S",
    "esc": "Superior",
    "v": "500 vagas",
-   "sal": "até R$ 15.750,00",
+   "sal": "até R$ 17.269,66",
    "cargos": "Médico",
    "i": "2026-12-15",
    "f": "2027-01-04",
@@ -207,10 +207,10 @@
    "fonte": "PCI Concursos",
    "nac": "Outros nacionais",
    "uf": "",
-   "site": "www.avalia.org.br",
    "pd": "2027-01-24",
    "px": "Prova 24/01",
-   "tax": "R$ 350,00"
+   "tax": "R$ 350,00",
+   "site": "www.avalia.org.br"
   },
   {
    "id": "pci-ifsp-abre-concurso-publico-para-cargos-tecnico-administrativos",
@@ -229,8 +229,8 @@
    "fonte": "PCI Concursos",
    "nac": "Institutos e universidades federais",
    "uf": "SP",
-   "site": "concursopublico.ifsp.edu.br",
-   "tax": "R$ 120,00 a R$ 150,00"
+   "tax": "R$ 120,00 a R$ 150,00",
+   "site": "concursopublico.ifsp.edu.br"
   },
   {
    "id": "pci-ifto-to-abre-selecao-com-31-vagas-para-profissionais-de-aee-e-libras",
@@ -249,9 +249,9 @@
    "fonte": "PCI Concursos",
    "nac": "Institutos e universidades federais",
    "uf": "TO",
-   "tax": "Gratuita",
    "pd": "2027-01-12",
-   "px": "Prova 12/01"
+   "px": "Prova 12/01",
+   "tax": "Gratuita"
   },
   {
    "id": "pci-ifg-go-abre-concurso-publico-para-tecnicos-administrativos-em-educacao",
@@ -270,10 +270,10 @@
    "fonte": "PCI Concursos",
    "nac": "Institutos e universidades federais",
    "uf": "GO",
-   "site": "www.institutoaocp.org.br",
    "pd": "2027-02-14",
    "px": "Prova 14/02",
-   "tax": "R$ 140,00 a R$ 180,00"
+   "tax": "R$ 140,00 a R$ 180,00",
+   "site": "www.institutoaocp.org.br"
   },
   {
    "id": "pci-prefeitura-de-curvelo-mg-abre-vagas-para-secretaria-de-educacao",
@@ -601,10 +601,10 @@
    "f": "2026-11-18",
    "u": "https://www.pciconcursos.com.br/noticias/fumep-de-sete-lagoas-mg-retifica-concurso-publico-para-diversos-niveis-de-escolaridade",
    "fonte": "PCI Concursos",
-   "site": "www.gestaodeconcursos.com.br",
    "pd": "2026-12-20",
    "px": "Prova 20/12",
    "tax": "R$ 60,00 a R$ 80,00",
+   "site": "www.gestaodeconcursos.com.br",
    "banca": "Fundep",
    "note": "Retificação elevou as vagas para 41 em algumas fontes."
   },
