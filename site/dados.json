@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-19 15:45",
+ "atualizado_em": "2026-12-19 20:32",
  "cidades": {
   "Sete Lagoas": 0,
   "Prudente de Morais": 13,
@@ -274,6 +274,22 @@
    "px": "Prova 14/02",
    "tax": "R$ 140,00 a R$ 180,00",
    "site": "www.institutoaocp.org.br"
+  },
+  {
+   "id": "pci-prefeitura-de-sete-lagoas-mg-abre-processo-seletivo-para-medico-generalista-na-area-de-radiologia",
+   "t": "Prefeitura de Sete Lagoas - MG abre processo seletivo para médico generalista na área de radiologia",
+   "org": "Prefeitura de Sete Lagoas",
+   "c": "Sete Lagoas",
+   "y": "Processo seletivo",
+   "lv": "S",
+   "esc": "Superior",
+   "v": "1 vaga",
+   "sal": "até R$ 2.043,83",
+   "cargos": "Médico generalista",
+   "i": "",
+   "f": "2026-12-22",
+   "u": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sete-lagoas-mg-abre-processo-seletivo-para-medico-generalista-na-area-de-radiologia",
+   "fonte": "PCI Concursos"
   },
   {
    "id": "pci-prefeitura-de-curvelo-mg-abre-vagas-para-secretaria-de-educacao",
