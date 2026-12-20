@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-19 20:32",
+ "atualizado_em": "2026-12-20 11:39",
  "cidades": {
   "Sete Lagoas": 0,
   "Prudente de Morais": 13,
@@ -129,6 +129,24 @@
    "uf": "PR"
   },
   {
+   "id": "pci-ifrs-rs-abre-selecao-para-estagio-de-niveis-medio-e-superior-em-farroupilha-com-bolsas-de-ate-1055",
+   "t": "IFRS - RS abre seleção para estágio de níveis médio e superior em Farroupilha com bolsas de até R$ 1.055,89",
+   "org": "IFRS",
+   "c": "",
+   "y": "Estágio / residência",
+   "lv": "MS",
+   "esc": "Médio / Superior",
+   "v": "2 vagas",
+   "sal": "até R$ 1.055,89",
+   "cargos": "Estagiário",
+   "i": "2026-12-21",
+   "f": "2027-01-20",
+   "u": "https://www.pciconcursos.com.br/noticias/ifrs-rs-abre-selecao-para-estagio-de-niveis-medio-e-superior-em-farroupilha-com-bolsas-de-ate-1055",
+   "fonte": "PCI Concursos",
+   "nac": "Institutos e universidades federais",
+   "uf": "RS"
+  },
+  {
    "id": "pci-marinha-do-brasil-ms-abre-17-vagas-e-cadastro-reserva-para-oficiais-temporarios-em-ladario",
    "t": "Marinha do Brasil - MS abre 17 vagas e cadastro reserva para oficiais temporários em Ladário",
    "org": "Marinha do Brasil",
@@ -185,10 +203,10 @@
    "fonte": "PCI Concursos",
    "nac": "Forças Armadas",
    "uf": "SP",
+   "site": "ingresso.eear.fab.mil.br",
    "pd": "2027-04-11",
    "px": "Prova 11/04",
-   "tax": "R$ 100,00",
-   "site": "ingresso.eear.fab.mil.br"
+   "tax": "R$ 100,00"
   },
   {
    "id": "pci-agsus-brasil-processo-seletivo-oferece-500-vagas-imediatas-para-medicos-com-salarios-de-17269",
@@ -207,10 +225,10 @@
    "fonte": "PCI Concursos",
    "nac": "Outros nacionais",
    "uf": "",
+   "site": "www.avalia.org.br",
    "pd": "2027-01-24",
    "px": "Prova 24/01",
-   "tax": "R$ 350,00",
-   "site": "www.avalia.org.br"
+   "tax": "R$ 350,00"
   },
   {
    "id": "pci-ifsp-abre-concurso-publico-para-cargos-tecnico-administrativos",
@@ -229,8 +247,8 @@
    "fonte": "PCI Concursos",
    "nac": "Institutos e universidades federais",
    "uf": "SP",
-   "tax": "R$ 120,00 a R$ 150,00",
-   "site": "concursopublico.ifsp.edu.br"
+   "site": "concursopublico.ifsp.edu.br",
+   "tax": "R$ 120,00 a R$ 150,00"
   },
   {
    "id": "pci-ifto-to-abre-selecao-com-31-vagas-para-profissionais-de-aee-e-libras",
@@ -249,9 +267,9 @@
    "fonte": "PCI Concursos",
    "nac": "Institutos e universidades federais",
    "uf": "TO",
+   "tax": "Gratuita",
    "pd": "2027-01-12",
-   "px": "Prova 12/01",
-   "tax": "Gratuita"
+   "px": "Prova 12/01"
   },
   {
    "id": "pci-ifg-go-abre-concurso-publico-para-tecnicos-administrativos-em-educacao",
@@ -270,10 +288,10 @@
    "fonte": "PCI Concursos",
    "nac": "Institutos e universidades federais",
    "uf": "GO",
+   "site": "www.institutoaocp.org.br",
    "pd": "2027-02-14",
    "px": "Prova 14/02",
-   "tax": "R$ 140,00 a R$ 180,00",
-   "site": "www.institutoaocp.org.br"
+   "tax": "R$ 140,00 a R$ 180,00"
   },
   {
    "id": "pci-prefeitura-de-sete-lagoas-mg-abre-processo-seletivo-para-medico-generalista-na-area-de-radiologia",
@@ -617,10 +635,10 @@
    "f": "2026-11-18",
    "u": "https://www.pciconcursos.com.br/noticias/fumep-de-sete-lagoas-mg-retifica-concurso-publico-para-diversos-niveis-de-escolaridade",
    "fonte": "PCI Concursos",
+   "site": "www.gestaodeconcursos.com.br",
    "pd": "2026-12-20",
    "px": "Prova 20/12",
    "tax": "R$ 60,00 a R$ 80,00",
-   "site": "www.gestaodeconcursos.com.br",
    "banca": "Fundep",
    "note": "Retificação elevou as vagas para 41 em algumas fontes."
   },
