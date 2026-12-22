@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-22 12:57",
+ "atualizado_em": "2026-12-22 17:30",
  "cidades": {
   "Sete Lagoas": 0,
   "Prudente de Morais": 13,
@@ -187,6 +187,27 @@
    "tax": "R$ 150,00"
   },
   {
+   "id": "pci-ufam-am-abre-selecao-para-tecnicos-em-linguagem-de-sinais-com-10-vagas-profissionais",
+   "t": "UFAM - AM abre seleção para técnicos em linguagem de sinais com 10 vagas profissionais",
+   "org": "UFAM",
+   "c": "",
+   "y": "Processo seletivo",
+   "lv": "S",
+   "esc": "Superior",
+   "v": "10 vagas",
+   "sal": "até R$ 5.215,39",
+   "cargos": "Profissional Técnico Especializado em Linguagem de Sinais Nível Superior",
+   "i": "2027-01-04",
+   "f": "2027-01-11",
+   "u": "https://www.pciconcursos.com.br/noticias/ufam-am-abre-selecao-para-tecnicos-em-linguagem-de-sinais-com-10-vagas-profissionais",
+   "fonte": "PCI Concursos",
+   "nac": "Institutos e universidades federais",
+   "uf": "AM",
+   "pd": "2027-01-18",
+   "px": "Prova 18/01",
+   "tax": "R$ 90,00"
+  },
+  {
    "id": "pci-ufpa-pa-abre-selecao-para-bolsista-com-remuneracao-de-1850",
    "t": "UFPA - PA abre seleção para bolsista com remuneração de R$ 1.850,00",
    "org": "UFPA",
@@ -222,10 +243,10 @@
    "fonte": "PCI Concursos",
    "nac": "Forças Armadas",
    "uf": "SP",
-   "site": "ingresso.eear.fab.mil.br",
    "pd": "2027-04-11",
    "px": "Prova 11/04",
-   "tax": "R$ 100,00"
+   "tax": "R$ 100,00",
+   "site": "ingresso.eear.fab.mil.br"
   },
   {
    "id": "pci-agsus-brasil-processo-seletivo-oferece-500-vagas-imediatas-para-medicos-com-salarios-de-17269",
@@ -244,10 +265,10 @@
    "fonte": "PCI Concursos",
    "nac": "Outros nacionais",
    "uf": "",
-   "site": "www.avalia.org.br",
    "pd": "2027-01-24",
    "px": "Prova 24/01",
-   "tax": "R$ 350,00"
+   "tax": "R$ 350,00",
+   "site": "www.avalia.org.br"
   },
   {
    "id": "pci-ifsp-abre-concurso-publico-para-cargos-tecnico-administrativos",
@@ -266,8 +287,8 @@
    "fonte": "PCI Concursos",
    "nac": "Institutos e universidades federais",
    "uf": "SP",
-   "site": "concursopublico.ifsp.edu.br",
-   "tax": "R$ 120,00 a R$ 150,00"
+   "tax": "R$ 120,00 a R$ 150,00",
+   "site": "concursopublico.ifsp.edu.br"
   },
   {
    "id": "pci-ifto-to-abre-selecao-com-31-vagas-para-profissionais-de-aee-e-libras",
@@ -286,9 +307,9 @@
    "fonte": "PCI Concursos",
    "nac": "Institutos e universidades federais",
    "uf": "TO",
-   "tax": "Gratuita",
    "pd": "2027-01-12",
-   "px": "Prova 12/01"
+   "px": "Prova 12/01",
+   "tax": "Gratuita"
   },
   {
    "id": "pci-ifg-go-abre-concurso-publico-para-tecnicos-administrativos-em-educacao",
@@ -307,10 +328,10 @@
    "fonte": "PCI Concursos",
    "nac": "Institutos e universidades federais",
    "uf": "GO",
-   "site": "www.institutoaocp.org.br",
    "pd": "2027-02-14",
    "px": "Prova 14/02",
-   "tax": "R$ 140,00 a R$ 180,00"
+   "tax": "R$ 140,00 a R$ 180,00",
+   "site": "www.institutoaocp.org.br"
   },
   {
    "id": "pci-prefeitura-de-sete-lagoas-mg-abre-processo-seletivo-para-medico-generalista-na-area-de-radiologia",
@@ -1313,38 +1334,6 @@
    "f": "2025-11-20",
    "u": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jequitiba-mg-abre-sete-vagas-em-novo-processo-seletivo",
    "fonte": "PCI Concursos"
-  },
-  {
-   "id": "prev-receita-federal",
-   "t": "Concurso Receita Federal",
-   "org": "Receita Federal do Brasil",
-   "c": "",
-   "nac": "Receita Federal",
-   "y": "Concurso público",
-   "lv": "S",
-   "v": "146",
-   "sal": "até R$ 24 mil",
-   "cargos": "auditor-fiscal da Receita Federal e analista-tributário da Receita Federal",
-   "banca": "Fundação Getulio Vargas (FGV)",
-   "sit": "banca contratada",
-   "u": "https://folha.qconcursos.com/n/concurso-receita-federal",
-   "fonte": "Folha Dirigida"
-  },
-  {
-   "id": "prev-anpd",
-   "t": "Concurso ANPD",
-   "org": "Agência Nacional de Proteção de Dados",
-   "c": "",
-   "nac": "Agências e autarquias",
-   "y": "Concurso público",
-   "lv": "S",
-   "v": "50",
-   "sal": "R$ 16.413,35",
-   "cargos": "especialista em regulação de proteção de dados",
-   "banca": "Cebraspe",
-   "sit": "banca contratada",
-   "u": "https://folha.qconcursos.com/n/concurso-anpd",
-   "fonte": "Folha Dirigida"
   },
   {
    "id": "prev-bacen",
