@@ -226,10 +226,10 @@
    "nac": "Forças Armadas",
    "uf": "SP",
    "lido_em": "2026-12-23",
-   "site": "ingresso.eear.fab.mil.br",
    "pd": "2027-04-11",
    "px": "Prova 11/04",
-   "tax": "R$ 100,00"
+   "tax": "R$ 100,00",
+   "site": "ingresso.eear.fab.mil.br"
   },
   {
    "id": "pci-agsus-brasil-processo-seletivo-oferece-500-vagas-imediatas-para-medicos-com-salarios-de-17269",
@@ -249,10 +249,10 @@
    "nac": "Outros nacionais",
    "uf": "",
    "lido_em": "2026-12-23",
-   "site": "www.avalia.org.br",
    "pd": "2027-01-24",
    "px": "Prova 24/01",
-   "tax": "R$ 350,00"
+   "tax": "R$ 350,00",
+   "site": "www.avalia.org.br"
   },
   {
    "id": "pci-ifsp-abre-concurso-publico-para-cargos-tecnico-administrativos",
@@ -272,8 +272,8 @@
    "nac": "Institutos e universidades federais",
    "uf": "SP",
    "lido_em": "2026-12-23",
-   "site": "concursopublico.ifsp.edu.br",
-   "tax": "R$ 120,00 a R$ 150,00"
+   "tax": "R$ 120,00 a R$ 150,00",
+   "site": "concursopublico.ifsp.edu.br"
   },
   {
    "id": "pci-ifto-to-abre-selecao-com-31-vagas-para-profissionais-de-aee-e-libras",
@@ -293,9 +293,9 @@
    "nac": "Institutos e universidades federais",
    "uf": "TO",
    "lido_em": "2026-12-23",
-   "tax": "Gratuita",
    "pd": "2027-01-12",
-   "px": "Prova 12/01"
+   "px": "Prova 12/01",
+   "tax": "Gratuita"
   },
   {
    "id": "pci-prefeitura-de-capim-branco-mg-abre-selecao-para-reserva-em-diversos-cargos-na-educacao",
@@ -333,10 +333,10 @@
    "nac": "Institutos e universidades federais",
    "uf": "GO",
    "lido_em": "2026-12-23",
-   "site": "www.institutoaocp.org.br",
    "pd": "2027-02-14",
    "px": "Prova 14/02",
-   "tax": "R$ 140,00 a R$ 180,00"
+   "tax": "R$ 140,00 a R$ 180,00",
+   "site": "www.institutoaocp.org.br"
   },
   {
    "id": "pci-prefeitura-de-sete-lagoas-mg-abre-processo-seletivo-para-medico-generalista-na-area-de-radiologia",
