@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-22 17:30",
+ "atualizado_em": "2026-12-22 21:46",
  "cidades": {
   "Sete Lagoas": 0,
   "Prudente de Morais": 13,
@@ -109,6 +109,25 @@
    "pd": "2027-03-21",
    "px": "Prova 21/03",
    "tax": "R$ 130,00 a R$ 230,00"
+  },
+  {
+   "id": "pci-marinha-do-brasil-abre-selecao-com-678-vagas-de-pracas-temporarios-para-diversos-niveis-de-escolaridade",
+   "t": "Marinha do Brasil abre seleção com 678 vagas de praças temporários para diversos níveis de escolaridade",
+   "org": "Marinha do Brasil abre seleção com 678 vagas de praças temporários para diversos níveis de escolaridade",
+   "c": "",
+   "y": "Processo seletivo",
+   "lv": "FTS",
+   "esc": "Fundamental / Técnico / Superior",
+   "v": "678 vagas",
+   "sal": "até R$ 3.835,42",
+   "cargos": "Marinheiro Especializado, Cabo",
+   "i": "2026-12-10",
+   "f": "2027-02-03",
+   "u": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-abre-selecao-com-678-vagas-de-pracas-temporarios-para-diversos-niveis-de-escolaridade",
+   "fonte": "PCI Concursos",
+   "nac": "Forças Armadas",
+   "uf": "",
+   "tax": "R$ 75,00"
   },
   {
    "id": "pci-ifpr-pr-abre-selecao-para-interpretes-de-libras-e-cuidadores",
