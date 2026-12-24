@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-24 12:46",
+ "atualizado_em": "2026-12-24 17:12",
  "cidades": {
   "Sete Lagoas": 0,
   "Prudente de Morais": 13,
@@ -201,8 +201,8 @@
    "fonte": "PCI Concursos",
    "nac": "Institutos e universidades federais",
    "uf": "",
-   "site": "seletivo.ifmt.edu.br",
-   "tax": "Gratuita"
+   "tax": "Gratuita",
+   "site": "seletivo.ifmt.edu.br"
   },
   {
    "id": "pci-marinha-do-brasil-ms-abre-17-vagas-e-cadastro-reserva-para-oficiais-temporarios-em-ladario",
@@ -282,10 +282,10 @@
    "fonte": "PCI Concursos",
    "nac": "Forças Armadas",
    "uf": "SP",
-   "site": "ingresso.eear.fab.mil.br",
    "pd": "2027-04-11",
    "px": "Prova 11/04",
-   "tax": "R$ 100,00"
+   "tax": "R$ 100,00",
+   "site": "ingresso.eear.fab.mil.br"
   },
   {
    "id": "pci-agsus-brasil-processo-seletivo-oferece-500-vagas-imediatas-para-medicos-com-salarios-de-17269",
@@ -304,10 +304,10 @@
    "fonte": "PCI Concursos",
    "nac": "Outros nacionais",
    "uf": "",
-   "site": "www.avalia.org.br",
    "pd": "2027-01-24",
    "px": "Prova 24/01",
-   "tax": "R$ 350,00"
+   "tax": "R$ 350,00",
+   "site": "www.avalia.org.br"
   },
   {
    "id": "pci-ifsp-abre-concurso-publico-para-cargos-tecnico-administrativos",
@@ -326,8 +326,8 @@
    "fonte": "PCI Concursos",
    "nac": "Institutos e universidades federais",
    "uf": "SP",
-   "site": "concursopublico.ifsp.edu.br",
-   "tax": "R$ 120,00 a R$ 150,00"
+   "tax": "R$ 120,00 a R$ 150,00",
+   "site": "concursopublico.ifsp.edu.br"
   },
   {
    "id": "pci-ifto-to-abre-selecao-com-31-vagas-para-profissionais-de-aee-e-libras",
@@ -346,9 +346,9 @@
    "fonte": "PCI Concursos",
    "nac": "Institutos e universidades federais",
    "uf": "TO",
-   "tax": "Gratuita",
    "pd": "2027-01-12",
-   "px": "Prova 12/01"
+   "px": "Prova 12/01",
+   "tax": "Gratuita"
   },
   {
    "id": "pci-prefeitura-de-capim-branco-mg-abre-selecao-para-reserva-em-diversos-cargos-na-educacao",
