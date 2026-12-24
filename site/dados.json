@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-23 17:09",
+ "atualizado_em": "2026-12-23 21:49",
  "cidades": {
   "Sete Lagoas": 0,
   "Prudente de Morais": 13,
@@ -183,6 +183,26 @@
    "fonte": "PCI Concursos",
    "nac": "Institutos e universidades federais",
    "uf": "RS"
+  },
+  {
+   "id": "pci-ifmt-mt-abre-processo-seletivo-com-23-vagas-para-professores-substitutos",
+   "t": "IFMT - MT abre processo seletivo com 23 vagas para professores substitutos",
+   "org": "IFMT",
+   "c": "",
+   "y": "Processo seletivo",
+   "lv": "S",
+   "esc": "Superior",
+   "v": "23 vagas",
+   "sal": "até R$ 8.340,33",
+   "cargos": "Professor substituto",
+   "i": "2027-01-04",
+   "f": "2027-01-18",
+   "u": "https://www.pciconcursos.com.br/noticias/ifmt-mt-abre-processo-seletivo-com-23-vagas-para-professores-substitutos",
+   "fonte": "PCI Concursos",
+   "nac": "Institutos e universidades federais",
+   "uf": "",
+   "site": "seletivo.ifmt.edu.br",
+   "tax": "Gratuita"
   },
   {
    "id": "pci-marinha-do-brasil-ms-abre-17-vagas-e-cadastro-reserva-para-oficiais-temporarios-em-ladario",
