@@ -292,8 +292,8 @@
    "nac": "Institutos e universidades federais",
    "uf": "",
    "lido_em": "2026-12-25",
-   "site": "seletivo.ifmt.edu.br",
-   "tax": "Gratuita"
+   "tax": "Gratuita",
+   "site": "seletivo.ifmt.edu.br"
   },
   {
    "id": "pci-marinha-do-brasil-ms-abre-17-vagas-e-cadastro-reserva-para-oficiais-temporarios-em-ladario",
@@ -377,8 +377,8 @@
    "nac": "Forças Armadas",
    "uf": "",
    "lido_em": "2026-12-25",
-   "site": "areadocandidato.marinha.mil.br",
-   "tax": "R$ 150,00"
+   "tax": "R$ 150,00",
+   "site": "areadocandidato.marinha.mil.br"
   },
   {
    "id": "pci-marinha-do-brasil-3-distrito-naval-prorroga-selecao-para-oficiais-temporarios",
@@ -398,10 +398,10 @@
    "nac": "Forças Armadas",
    "uf": "",
    "lido_em": "2026-12-25",
-   "site": "www.inscricao.marinha.mil.br",
    "pd": "2027-02-21",
    "px": "Prova 21/02",
-   "tax": "R$ 150,00"
+   "tax": "R$ 150,00",
+   "site": "www.inscricao.marinha.mil.br"
   },
   {
    "id": "pci-marinha-do-brasil-4-distrito-naval-prorroga-selecao-para-oficiais-temporarios-com-26-vagas",
@@ -421,8 +421,8 @@
    "nac": "Forças Armadas",
    "uf": "",
    "lido_em": "2026-12-25",
-   "site": "www.marinha.mil.br",
-   "tax": "R$ 150,00"
+   "tax": "R$ 150,00",
+   "site": "www.marinha.mil.br"
   },
   {
    "id": "pci-marinha-do-brasil-8-distrito-naval-prorroga-selecoes-com-39-vagas-de-oficiais-rm2-em-sp-e-pr",
@@ -462,8 +462,8 @@
    "nac": "Forças Armadas",
    "uf": "BA",
    "lido_em": "2026-12-25",
-   "site": "www.marinha.mil.br",
-   "tax": "R$ 150,00"
+   "tax": "R$ 150,00",
+   "site": "www.marinha.mil.br"
   },
   {
    "id": "pci-marinha-do-brasil-5-distrito-naval-prorroga-selecao-com-6-vagas-para-oficiais-medicos-temporarios-no-rs",
@@ -483,10 +483,10 @@
    "nac": "Forças Armadas",
    "uf": "RS",
    "lido_em": "2026-12-25",
-   "site": "www.marinha.mil.br",
    "pd": "2027-02-21",
    "px": "Prova 21/02",
-   "tax": "R$ 150,00"
+   "tax": "R$ 150,00",
+   "site": "www.marinha.mil.br"
   },
   {
    "id": "pci-ufpa-pa-abre-selecao-para-bolsista-com-remuneracao-de-1850",
@@ -526,10 +526,10 @@
    "nac": "Forças Armadas",
    "uf": "SP",
    "lido_em": "2026-12-25",
-   "site": "ingresso.eear.fab.mil.br",
    "pd": "2027-04-11",
    "px": "Prova 11/04",
-   "tax": "R$ 100,00"
+   "tax": "R$ 100,00",
+   "site": "ingresso.eear.fab.mil.br"
   },
   {
    "id": "pci-agsus-brasil-processo-seletivo-oferece-500-vagas-imediatas-para-medicos-com-salarios-de-17269",
@@ -549,10 +549,10 @@
    "nac": "Outros nacionais",
    "uf": "",
    "lido_em": "2026-12-25",
-   "site": "www.avalia.org.br",
    "pd": "2027-01-24",
    "px": "Prova 24/01",
-   "tax": "R$ 350,00"
+   "tax": "R$ 350,00",
+   "site": "www.avalia.org.br"
   },
   {
    "id": "pci-ifsp-abre-concurso-publico-para-cargos-tecnico-administrativos",
@@ -572,8 +572,8 @@
    "nac": "Institutos e universidades federais",
    "uf": "SP",
    "lido_em": "2026-12-25",
-   "site": "concursopublico.ifsp.edu.br",
-   "tax": "R$ 120,00 a R$ 150,00"
+   "tax": "R$ 120,00 a R$ 150,00",
+   "site": "concursopublico.ifsp.edu.br"
   },
   {
    "id": "pci-ifto-to-abre-selecao-com-31-vagas-para-profissionais-de-aee-e-libras",
@@ -593,9 +593,9 @@
    "nac": "Institutos e universidades federais",
    "uf": "TO",
    "lido_em": "2026-12-25",
-   "tax": "Gratuita",
    "pd": "2027-01-12",
-   "px": "Prova 12/01"
+   "px": "Prova 12/01",
+   "tax": "Gratuita"
   },
   {
    "id": "pci-prefeitura-de-capim-branco-mg-abre-selecao-para-reserva-em-diversos-cargos-na-educacao",
