@@ -17,7 +17,7 @@
    "fonte": "PCI Concursos",
    "nac": "Forças Armadas",
    "uf": "",
-   "lido_em": "2026-12-25",
+   "lido_em": "2026-12-26",
    "pd": "2027-04-25",
    "px": "Prova 25/04",
    "tax": "R$ 56,00"
@@ -39,7 +39,7 @@
    "fonte": "PCI Concursos",
    "nac": "Tribunais federais",
    "uf": "MT",
-   "lido_em": "2026-12-25",
+   "lido_em": "2026-12-26",
    "pd": "2027-05-16",
    "px": "Prova 16/05",
    "tax": "R$ 100,00 a R$ 120,00"
@@ -61,7 +61,7 @@
    "fonte": "PCI Concursos",
    "nac": "Receita Federal",
    "uf": "",
-   "lido_em": "2026-12-25",
+   "lido_em": "2026-12-26",
    "pd": "2027-03-21",
    "px": "Prova 21/03",
    "tax": "R$ 130,00 a R$ 230,00"
@@ -103,7 +103,7 @@
    "fonte": "PCI Concursos",
    "nac": "Forças Armadas",
    "uf": "RS",
-   "lido_em": "2026-12-25",
+   "lido_em": "2026-12-26",
    "pd": "2027-03-14",
    "px": "Prova 14/03",
    "tax": "R$ 75,00"
@@ -125,7 +125,7 @@
    "fonte": "PCI Concursos",
    "nac": "Forças Armadas",
    "uf": "DF",
-   "lido_em": "2026-12-25",
+   "lido_em": "2026-12-26",
    "tax": "R$ 75,00"
   },
   {
@@ -145,7 +145,7 @@
    "fonte": "PCI Concursos",
    "nac": "Forças Armadas",
    "uf": "MS",
-   "lido_em": "2026-12-25",
+   "lido_em": "2026-12-26",
    "pd": "2027-03-14",
    "px": "Prova 14/03",
    "tax": "R$ 75,00"
@@ -167,7 +167,7 @@
    "fonte": "PCI Concursos",
    "nac": "Forças Armadas",
    "uf": "PA",
-   "lido_em": "2026-12-25",
+   "lido_em": "2026-12-26",
    "pd": "2027-03-14",
    "px": "Prova 14/03",
    "tax": "R$ 75,00"
@@ -189,7 +189,7 @@
    "fonte": "PCI Concursos",
    "nac": "Forças Armadas",
    "uf": "BA",
-   "lido_em": "2026-12-25",
+   "lido_em": "2026-12-26",
    "pd": "2027-03-14",
    "px": "Prova 14/03",
    "tax": "R$ 75,00"
@@ -211,7 +211,7 @@
    "fonte": "PCI Concursos",
    "nac": "Forças Armadas",
    "uf": "RN",
-   "lido_em": "2026-12-25",
+   "lido_em": "2026-12-26",
    "pd": "2027-03-14",
    "px": "Prova 14/03",
    "tax": "R$ 75,00"
@@ -233,7 +233,7 @@
    "fonte": "PCI Concursos",
    "nac": "Institutos e universidades federais",
    "uf": "PR",
-   "lido_em": "2026-12-25"
+   "lido_em": "2026-12-26"
   },
   {
    "id": "pci-ufjf-mg-abre-500-vagas-para-pos-graduacao-em-gestao-publica-em-protecao-e-defesa-civil",
@@ -252,7 +252,7 @@
    "fonte": "PCI Concursos",
    "nac": "Institutos e universidades federais",
    "uf": "MG",
-   "lido_em": "2026-12-25",
+   "lido_em": "2026-12-26",
    "tax": "Gratuita"
   },
   {
@@ -272,7 +272,7 @@
    "fonte": "PCI Concursos",
    "nac": "Institutos e universidades federais",
    "uf": "RS",
-   "lido_em": "2026-12-25"
+   "lido_em": "2026-12-26"
   },
   {
    "id": "pci-ifmt-mt-abre-processo-seletivo-com-23-vagas-para-professores-substitutos",
@@ -291,9 +291,9 @@
    "fonte": "PCI Concursos",
    "nac": "Institutos e universidades federais",
    "uf": "",
-   "lido_em": "2026-12-25",
-   "tax": "Gratuita",
-   "site": "seletivo.ifmt.edu.br"
+   "lido_em": "2026-12-26",
+   "site": "seletivo.ifmt.edu.br",
+   "tax": "Gratuita"
   },
   {
    "id": "pci-marinha-do-brasil-ms-abre-17-vagas-e-cadastro-reserva-para-oficiais-temporarios-em-ladario",
@@ -312,7 +312,7 @@
    "fonte": "PCI Concursos",
    "nac": "Forças Armadas",
    "uf": "MS",
-   "lido_em": "2026-12-25",
+   "lido_em": "2026-12-26",
    "pd": "2027-02-21",
    "px": "Prova 21/02",
    "tax": "R$ 150,00"
@@ -334,7 +334,7 @@
    "fonte": "PCI Concursos",
    "nac": "Institutos e universidades federais",
    "uf": "AM",
-   "lido_em": "2026-12-25",
+   "lido_em": "2026-12-26",
    "pd": "2027-01-18",
    "px": "Prova 18/01",
    "tax": "R$ 90,00"
@@ -356,7 +356,7 @@
    "fonte": "PCI Concursos",
    "nac": "Outros nacionais",
    "uf": "",
-   "lido_em": "2026-12-25",
+   "lido_em": "2026-12-26",
    "tax": "R$ 150,00"
   },
   {
@@ -376,9 +376,9 @@
    "fonte": "PCI Concursos",
    "nac": "Forças Armadas",
    "uf": "",
-   "lido_em": "2026-12-25",
-   "tax": "R$ 150,00",
-   "site": "areadocandidato.marinha.mil.br"
+   "lido_em": "2026-12-26",
+   "site": "areadocandidato.marinha.mil.br",
+   "tax": "R$ 150,00"
   },
   {
    "id": "pci-marinha-do-brasil-3-distrito-naval-prorroga-selecao-para-oficiais-temporarios",
@@ -397,11 +397,11 @@
    "fonte": "PCI Concursos",
    "nac": "Forças Armadas",
    "uf": "",
-   "lido_em": "2026-12-25",
+   "lido_em": "2026-12-26",
+   "site": "www.inscricao.marinha.mil.br",
    "pd": "2027-02-21",
    "px": "Prova 21/02",
-   "tax": "R$ 150,00",
-   "site": "www.inscricao.marinha.mil.br"
+   "tax": "R$ 150,00"
   },
   {
    "id": "pci-marinha-do-brasil-4-distrito-naval-prorroga-selecao-para-oficiais-temporarios-com-26-vagas",
@@ -420,9 +420,9 @@
    "fonte": "PCI Concursos",
    "nac": "Forças Armadas",
    "uf": "",
-   "lido_em": "2026-12-25",
-   "tax": "R$ 150,00",
-   "site": "www.marinha.mil.br"
+   "lido_em": "2026-12-26",
+   "site": "www.marinha.mil.br",
+   "tax": "R$ 150,00"
   },
   {
    "id": "pci-marinha-do-brasil-8-distrito-naval-prorroga-selecoes-com-39-vagas-de-oficiais-rm2-em-sp-e-pr",
@@ -441,7 +441,7 @@
    "fonte": "PCI Concursos",
    "nac": "Forças Armadas",
    "uf": "SP",
-   "lido_em": "2026-12-25",
+   "lido_em": "2026-12-26",
    "tax": "R$ 150,00"
   },
   {
@@ -461,9 +461,9 @@
    "fonte": "PCI Concursos",
    "nac": "Forças Armadas",
    "uf": "BA",
-   "lido_em": "2026-12-25",
-   "tax": "R$ 150,00",
-   "site": "www.marinha.mil.br"
+   "lido_em": "2026-12-26",
+   "site": "www.marinha.mil.br",
+   "tax": "R$ 150,00"
   },
   {
    "id": "pci-marinha-do-brasil-5-distrito-naval-prorroga-selecao-com-6-vagas-para-oficiais-medicos-temporarios-no-rs",
@@ -482,11 +482,11 @@
    "fonte": "PCI Concursos",
    "nac": "Forças Armadas",
    "uf": "RS",
-   "lido_em": "2026-12-25",
+   "lido_em": "2026-12-26",
+   "site": "www.marinha.mil.br",
    "pd": "2027-02-21",
    "px": "Prova 21/02",
-   "tax": "R$ 150,00",
-   "site": "www.marinha.mil.br"
+   "tax": "R$ 150,00"
   },
   {
    "id": "pci-ufpa-pa-abre-selecao-para-bolsista-com-remuneracao-de-1850",
@@ -505,7 +505,7 @@
    "fonte": "PCI Concursos",
    "nac": "Institutos e universidades federais",
    "uf": "PA",
-   "lido_em": "2026-12-25",
+   "lido_em": "2026-12-26",
    "tax": "Gratuita"
   },
   {
@@ -525,11 +525,11 @@
    "fonte": "PCI Concursos",
    "nac": "Forças Armadas",
    "uf": "SP",
-   "lido_em": "2026-12-25",
+   "lido_em": "2026-12-26",
+   "site": "ingresso.eear.fab.mil.br",
    "pd": "2027-04-11",
    "px": "Prova 11/04",
-   "tax": "R$ 100,00",
-   "site": "ingresso.eear.fab.mil.br"
+   "tax": "R$ 100,00"
   },
   {
    "id": "pci-agsus-brasil-processo-seletivo-oferece-500-vagas-imediatas-para-medicos-com-salarios-de-17269",
@@ -548,11 +548,11 @@
    "fonte": "PCI Concursos",
    "nac": "Outros nacionais",
    "uf": "",
-   "lido_em": "2026-12-25",
+   "lido_em": "2026-12-26",
+   "site": "www.avalia.org.br",
    "pd": "2027-01-24",
    "px": "Prova 24/01",
-   "tax": "R$ 350,00",
-   "site": "www.avalia.org.br"
+   "tax": "R$ 350,00"
   },
   {
    "id": "pci-ifsp-abre-concurso-publico-para-cargos-tecnico-administrativos",
@@ -571,9 +571,9 @@
    "fonte": "PCI Concursos",
    "nac": "Institutos e universidades federais",
    "uf": "SP",
-   "lido_em": "2026-12-25",
-   "tax": "R$ 120,00 a R$ 150,00",
-   "site": "concursopublico.ifsp.edu.br"
+   "lido_em": "2026-12-26",
+   "site": "concursopublico.ifsp.edu.br",
+   "tax": "R$ 120,00 a R$ 150,00"
   },
   {
    "id": "pci-ifto-to-abre-selecao-com-31-vagas-para-profissionais-de-aee-e-libras",
@@ -592,10 +592,10 @@
    "fonte": "PCI Concursos",
    "nac": "Institutos e universidades federais",
    "uf": "TO",
-   "lido_em": "2026-12-25",
+   "lido_em": "2026-12-26",
+   "tax": "Gratuita",
    "pd": "2027-01-12",
-   "px": "Prova 12/01",
-   "tax": "Gratuita"
+   "px": "Prova 12/01"
   },
   {
    "id": "pci-prefeitura-de-capim-branco-mg-abre-selecao-para-reserva-em-diversos-cargos-na-educacao",
@@ -612,7 +612,7 @@
    "f": "2026-12-30",
    "u": "https://www.pciconcursos.com.br/noticias/prefeitura-de-capim-branco-mg-abre-selecao-para-reserva-em-diversos-cargos-na-educacao",
    "fonte": "PCI Concursos",
-   "lido_em": "2026-12-25",
+   "lido_em": "2026-12-26",
    "tax": "Gratuita"
   },
   {
@@ -632,7 +632,7 @@
    "fonte": "PCI Concursos",
    "nac": "Institutos e universidades federais",
    "uf": "GO",
-   "lido_em": "2026-12-25",
+   "lido_em": "2026-12-26",
    "site": "www.institutoaocp.org.br",
    "pd": "2027-02-14",
    "px": "Prova 14/02",
@@ -653,7 +653,7 @@
    "f": "2026-12-22",
    "u": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sete-lagoas-mg-abre-processo-seletivo-para-medico-generalista-na-area-de-radiologia",
    "fonte": "PCI Concursos",
-   "lido_em": "2026-12-25"
+   "lido_em": "2026-12-26"
   },
   {
    "id": "pci-prefeitura-de-curvelo-mg-abre-vagas-para-secretaria-de-educacao",
@@ -670,7 +670,7 @@
    "f": "2026-12-21",
    "u": "https://www.pciconcursos.com.br/noticias/prefeitura-de-curvelo-mg-abre-vagas-para-secretaria-de-educacao",
    "fonte": "PCI Concursos",
-   "lido_em": "2026-12-25",
+   "lido_em": "2026-12-26",
    "tax": "Gratuita"
   },
   {
@@ -690,7 +690,7 @@
    "fonte": "PCI Concursos",
    "nac": "Ministérios",
    "uf": "",
-   "lido_em": "2026-12-25",
+   "lido_em": "2026-12-26",
    "pd": "2027-01-17",
    "px": "Prova 17/01",
    "tax": "R$ 60,00"
@@ -712,7 +712,7 @@
    "fonte": "PCI Concursos",
    "nac": "Institutos e universidades federais",
    "uf": "RS",
-   "lido_em": "2026-12-25",
+   "lido_em": "2026-12-26",
    "pd": "2027-01-31",
    "px": "Prova 31/01",
    "tax": "R$ 100,00 a R$ 120,00"
@@ -732,7 +732,7 @@
    "f": "2026-12-18",
    "u": "https://www.pciconcursos.com.br/noticias/prefeitura-de-prudente-de-morais-mg-abre-selecao-para-profissionais-da-educacao-basica",
    "fonte": "PCI Concursos",
-   "lido_em": "2026-12-25",
+   "lido_em": "2026-12-26",
    "tax": "Gratuita"
   },
   {
@@ -750,7 +750,7 @@
    "f": "2026-12-18",
    "u": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pedro-leopoldo-mg-abre-processo-seletivo-na-area-da-educacao",
    "fonte": "PCI Concursos",
-   "lido_em": "2026-12-25",
+   "lido_em": "2026-12-26",
    "tax": "Gratuita"
   },
   {
@@ -770,7 +770,7 @@
    "fonte": "PCI Concursos",
    "nac": "Forças Armadas",
    "uf": "MS",
-   "lido_em": "2026-12-25"
+   "lido_em": "2026-12-26"
   },
   {
    "id": "pci-associacao-das-pioneiras-sociais-abre-processo-seletivo-para-analista-de-tecnologia-da-informacao",
@@ -789,7 +789,7 @@
    "fonte": "PCI Concursos",
    "nac": "Outros nacionais",
    "uf": "",
-   "lido_em": "2026-12-25",
+   "lido_em": "2026-12-26",
    "pd": "2027-01-31",
    "px": "Prova 31/01"
   },
@@ -961,7 +961,7 @@
    "fonte": "PCI Concursos",
    "nac": "Tribunais federais",
    "uf": "RS",
-   "lido_em": "2026-12-25",
+   "lido_em": "2026-12-26",
    "pd": "2027-01-31",
    "px": "Prova 31/01",
    "tax": "R$ 90,00 a R$ 110,00"
@@ -1650,22 +1650,6 @@
    "i": "",
    "f": "2025-12-03",
    "u": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sete-lagoas-mg-divulga-prorrogacao-das-inscricoes-de-processo-seletivo",
-   "fonte": "PCI Concursos"
-  },
-  {
-   "id": "pci-prefeitura-de-jequitiba-mg-abre-sete-vagas-em-novo-processo-seletivo",
-   "t": "Prefeitura de Jequitibá - MG abre sete vagas em novo Processo Seletivo",
-   "org": "Prefeitura de Jequitibá",
-   "c": "Jequitibá",
-   "y": "Processo seletivo",
-   "lv": "MS",
-   "esc": "Médio / Superior",
-   "v": "7 vagas",
-   "sal": "até R$ 3552,28",
-   "cargos": "Vários Cargos",
-   "i": "",
-   "f": "2025-11-20",
-   "u": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jequitiba-mg-abre-sete-vagas-em-novo-processo-seletivo",
    "fonte": "PCI Concursos"
   }
  ],
