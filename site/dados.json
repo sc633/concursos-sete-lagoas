@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-27 21:16",
+ "atualizado_em": "2026-12-28 16:14",
  "cidades": {
   "Sete Lagoas": 0,
   "Prudente de Morais": 13,
@@ -109,6 +109,48 @@
    "pd": "2027-03-21",
    "px": "Prova 21/03",
    "tax": "R$ 130,00 a R$ 230,00"
+  },
+  {
+   "id": "pci-banco-central-do-brasil-abre-concurso-com-100-vagas-de-auditor-no-df-rj-e-sp",
+   "t": "Banco Central do Brasil abre concurso com 100 vagas de Auditor no DF, RJ e SP",
+   "org": "Banco Central do Brasil abre concurso com 100 vagas de Auditor no DF, RJ e SP",
+   "c": "",
+   "y": "Concurso público",
+   "lv": "S",
+   "esc": "Superior",
+   "v": "100 vagas",
+   "sal": "até R$ 20.000,00",
+   "cargos": "Auditor",
+   "i": "2027-01-04",
+   "f": "2027-02-04",
+   "u": "https://www.pciconcursos.com.br/noticias/banco-central-do-brasil-abre-concurso-com-100-vagas-de-auditor-no-df-rj-e-sp",
+   "fonte": "PCI Concursos",
+   "nac": "Banco Central",
+   "uf": "DF",
+   "pd": "2027-04-11",
+   "px": "Prova 11/04",
+   "tax": "R$ 100,00"
+  },
+  {
+   "id": "pci-banco-central-do-brasil-abre-concurso-com-50-vagas-para-tecnico",
+   "t": "Banco Central do Brasil abre concurso com 50 vagas para Técnico",
+   "org": "Banco Central do Brasil abre concurso com 50 vagas para Técnico",
+   "c": "",
+   "y": "Concurso público",
+   "lv": "M",
+   "esc": "Ensino Médio",
+   "v": "50 vagas",
+   "sal": "até R$ 8.300,00",
+   "cargos": "Técnico do Banco Central do Brasil",
+   "i": "2027-01-04",
+   "f": "2027-02-04",
+   "u": "https://www.pciconcursos.com.br/noticias/banco-central-do-brasil-abre-concurso-com-50-vagas-para-tecnico",
+   "fonte": "PCI Concursos",
+   "nac": "Banco Central",
+   "uf": "DF",
+   "pd": "2027-04-11",
+   "px": "Prova 11/04",
+   "tax": "R$ 70,00"
   },
   {
    "id": "pci-marinha-do-brasil-abre-selecao-com-678-vagas-de-pracas-temporarios-para-diversos-niveis-de-escolaridade",
@@ -325,8 +367,8 @@
    "fonte": "PCI Concursos",
    "nac": "Institutos e universidades federais",
    "uf": "",
-   "tax": "Gratuita",
-   "site": "seletivo.ifmt.edu.br"
+   "site": "seletivo.ifmt.edu.br",
+   "tax": "Gratuita"
   },
   {
    "id": "pci-marinha-do-brasil-ms-abre-17-vagas-e-cadastro-reserva-para-oficiais-temporarios-em-ladario",
@@ -406,8 +448,8 @@
    "fonte": "PCI Concursos",
    "nac": "Forças Armadas",
    "uf": "",
-   "tax": "R$ 150,00",
-   "site": "areadocandidato.marinha.mil.br"
+   "site": "areadocandidato.marinha.mil.br",
+   "tax": "R$ 150,00"
   },
   {
    "id": "pci-marinha-do-brasil-3-distrito-naval-prorroga-selecao-para-oficiais-temporarios",
@@ -426,10 +468,10 @@
    "fonte": "PCI Concursos",
    "nac": "Forças Armadas",
    "uf": "",
+   "site": "www.inscricao.marinha.mil.br",
    "pd": "2027-02-21",
    "px": "Prova 21/02",
-   "tax": "R$ 150,00",
-   "site": "www.inscricao.marinha.mil.br"
+   "tax": "R$ 150,00"
   },
   {
    "id": "pci-marinha-do-brasil-4-distrito-naval-prorroga-selecao-para-oficiais-temporarios-com-26-vagas",
@@ -448,8 +490,8 @@
    "fonte": "PCI Concursos",
    "nac": "Forças Armadas",
    "uf": "",
-   "tax": "R$ 150,00",
-   "site": "www.marinha.mil.br"
+   "site": "www.marinha.mil.br",
+   "tax": "R$ 150,00"
   },
   {
    "id": "pci-marinha-do-brasil-8-distrito-naval-prorroga-selecoes-com-39-vagas-de-oficiais-rm2-em-sp-e-pr",
@@ -487,8 +529,8 @@
    "fonte": "PCI Concursos",
    "nac": "Forças Armadas",
    "uf": "BA",
-   "tax": "R$ 150,00",
-   "site": "www.marinha.mil.br"
+   "site": "www.marinha.mil.br",
+   "tax": "R$ 150,00"
   },
   {
    "id": "pci-marinha-do-brasil-5-distrito-naval-prorroga-selecao-com-6-vagas-para-oficiais-medicos-temporarios-no-rs",
@@ -507,10 +549,10 @@
    "fonte": "PCI Concursos",
    "nac": "Forças Armadas",
    "uf": "RS",
+   "site": "www.marinha.mil.br",
    "pd": "2027-02-21",
    "px": "Prova 21/02",
-   "tax": "R$ 150,00",
-   "site": "www.marinha.mil.br"
+   "tax": "R$ 150,00"
   },
   {
    "id": "pci-ufpa-pa-abre-selecao-para-bolsista-com-remuneracao-de-1850",
@@ -548,10 +590,10 @@
    "fonte": "PCI Concursos",
    "nac": "Forças Armadas",
    "uf": "SP",
+   "site": "ingresso.eear.fab.mil.br",
    "pd": "2027-04-11",
    "px": "Prova 11/04",
-   "tax": "R$ 100,00",
-   "site": "ingresso.eear.fab.mil.br"
+   "tax": "R$ 100,00"
   },
   {
    "id": "pci-agsus-brasil-processo-seletivo-oferece-500-vagas-imediatas-para-medicos-com-salarios-de-17269",
@@ -570,10 +612,10 @@
    "fonte": "PCI Concursos",
    "nac": "Outros nacionais",
    "uf": "",
+   "site": "www.avalia.org.br",
    "pd": "2027-01-24",
    "px": "Prova 24/01",
-   "tax": "R$ 350,00",
-   "site": "www.avalia.org.br"
+   "tax": "R$ 350,00"
   },
   {
    "id": "pci-ifsp-abre-concurso-publico-para-cargos-tecnico-administrativos",
@@ -592,8 +634,8 @@
    "fonte": "PCI Concursos",
    "nac": "Institutos e universidades federais",
    "uf": "SP",
-   "tax": "R$ 120,00 a R$ 150,00",
-   "site": "concursopublico.ifsp.edu.br"
+   "site": "concursopublico.ifsp.edu.br",
+   "tax": "R$ 120,00 a R$ 150,00"
   },
   {
    "id": "pci-ifto-to-abre-selecao-com-31-vagas-para-profissionais-de-aee-e-libras",
@@ -612,9 +654,9 @@
    "fonte": "PCI Concursos",
    "nac": "Institutos e universidades federais",
    "uf": "TO",
+   "tax": "Gratuita",
    "pd": "2027-01-12",
-   "px": "Prova 12/01",
-   "tax": "Gratuita"
+   "px": "Prova 12/01"
   },
   {
    "id": "pci-prefeitura-de-capim-branco-mg-abre-selecao-para-reserva-em-diversos-cargos-na-educacao",
@@ -1644,17 +1686,17 @@
   {
    "id": "prev-bacen",
    "t": "Concurso Bacen",
-   "org": "Banco Central",
+   "org": "Concurso Bacen",
    "c": "",
-   "nac": "Banco Central",
+   "nac": "Outros nacionais",
    "y": "Concurso público",
    "lv": "MS",
-   "v": "170",
-   "sal": "R$ 8.300 a R$ 27.264,30",
-   "cargos": "técnico, auditor e procurador",
+   "v": "150 imediatas mais cadastro de reserva",
+   "sal": "R$ 8.300 e R$ 20 mil, mais benefícios",
+   "cargos": "técnico e auditor",
    "banca": "Fundação Getulio Vargas (FGV)",
-   "sit": "banca contratada",
-   "u": "https://folha.qconcursos.com/n/concurso-bacen-banco-central-do-brasil",
+   "sit": "editais publicados",
+   "u": "https://folha.qconcursos.com/n/concurso-bacen-2026-edital",
    "fonte": "Folha Dirigida"
   },
   {
