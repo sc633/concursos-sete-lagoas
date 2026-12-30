@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-29 22:37",
+ "atualizado_em": "2026-12-30 13:17",
  "cidades": {
   "Sete Lagoas": 0,
   "Prudente de Morais": 13,
@@ -67,6 +67,48 @@
    "pd": "2027-04-25",
    "px": "Prova 25/04",
    "tax": "R$ 56,00"
+  },
+  {
+   "id": "pci-ufmg-mg-abre-concurso-publico-com-108-vagas-para-tecnicos-e-analistas",
+   "t": "UFMG - MG abre concurso público com 108 vagas para técnicos e analistas",
+   "org": "UFMG",
+   "c": "",
+   "y": "Concurso público",
+   "lv": "MTS",
+   "esc": "Médio / Técnico / Superior",
+   "v": "108 vagas",
+   "sal": "até R$ 5.215,39",
+   "cargos": "Analista em Educação, Técnico em Educação",
+   "i": "2027-02-01",
+   "f": "2027-03-01",
+   "u": "https://www.pciconcursos.com.br/noticias/ufmg-mg-abre-concurso-publico-com-108-vagas-para-tecnicos-e-analistas",
+   "fonte": "PCI Concursos",
+   "nac": "Institutos e universidades federais",
+   "uf": "MG",
+   "pd": "2027-04-11",
+   "px": "Prova 11/04",
+   "tax": "R$ 110,00 a R$ 165,00"
+  },
+  {
+   "id": "pci-comando-da-aeronautica-sp-abre-55-vagas-para-oficiais-aviadores-intendentes-e-de-infantaria",
+   "t": "Comando da Aeronáutica - SP abre 55 vagas para Oficiais Aviadores, Intendentes e de Infantaria",
+   "org": "Comando da Aeronáutica",
+   "c": "",
+   "y": "Processo seletivo",
+   "lv": "M",
+   "esc": "Ensino Médio",
+   "v": "55 vagas",
+   "sal": "",
+   "cargos": "Oficial Aviador, Oficial Intendente, Oficial de Infantaria da Aeronáutica",
+   "i": "2027-01-21",
+   "f": "2027-02-15",
+   "u": "https://www.pciconcursos.com.br/noticias/comando-da-aeronautica-sp-abre-55-vagas-para-oficiais-aviadores-intendentes-e-de-infantaria",
+   "fonte": "PCI Concursos",
+   "nac": "Forças Armadas",
+   "uf": "SP",
+   "pd": "2027-06-06",
+   "px": "Prova 06/06",
+   "tax": "R$ 120,00"
   },
   {
    "id": "pci-trt-23-mt-abre-concurso-para-cadastro-reserva-de-analistas-e-tecnicos-judiciarios",
@@ -388,8 +430,8 @@
    "fonte": "PCI Concursos",
    "nac": "Institutos e universidades federais",
    "uf": "",
-   "tax": "Gratuita",
-   "site": "seletivo.ifmt.edu.br"
+   "site": "seletivo.ifmt.edu.br",
+   "tax": "Gratuita"
   },
   {
    "id": "pci-marinha-do-brasil-ms-abre-17-vagas-e-cadastro-reserva-para-oficiais-temporarios-em-ladario",
@@ -469,8 +511,8 @@
    "fonte": "PCI Concursos",
    "nac": "Forças Armadas",
    "uf": "",
-   "tax": "R$ 150,00",
-   "site": "areadocandidato.marinha.mil.br"
+   "site": "areadocandidato.marinha.mil.br",
+   "tax": "R$ 150,00"
   },
   {
    "id": "pci-marinha-do-brasil-3-distrito-naval-prorroga-selecao-para-oficiais-temporarios",
@@ -489,10 +531,10 @@
    "fonte": "PCI Concursos",
    "nac": "Forças Armadas",
    "uf": "",
+   "site": "www.inscricao.marinha.mil.br",
    "pd": "2027-02-21",
    "px": "Prova 21/02",
-   "tax": "R$ 150,00",
-   "site": "www.inscricao.marinha.mil.br"
+   "tax": "R$ 150,00"
   },
   {
    "id": "pci-marinha-do-brasil-4-distrito-naval-prorroga-selecao-para-oficiais-temporarios-com-26-vagas",
@@ -511,8 +553,8 @@
    "fonte": "PCI Concursos",
    "nac": "Forças Armadas",
    "uf": "",
-   "tax": "R$ 150,00",
-   "site": "www.marinha.mil.br"
+   "site": "www.marinha.mil.br",
+   "tax": "R$ 150,00"
   },
   {
    "id": "pci-marinha-do-brasil-8-distrito-naval-prorroga-selecoes-com-39-vagas-de-oficiais-rm2-em-sp-e-pr",
@@ -550,8 +592,8 @@
    "fonte": "PCI Concursos",
    "nac": "Forças Armadas",
    "uf": "BA",
-   "tax": "R$ 150,00",
-   "site": "www.marinha.mil.br"
+   "site": "www.marinha.mil.br",
+   "tax": "R$ 150,00"
   },
   {
    "id": "pci-marinha-do-brasil-5-distrito-naval-prorroga-selecao-com-6-vagas-para-oficiais-medicos-temporarios-no-rs",
@@ -570,10 +612,10 @@
    "fonte": "PCI Concursos",
    "nac": "Forças Armadas",
    "uf": "RS",
+   "site": "www.marinha.mil.br",
    "pd": "2027-02-21",
    "px": "Prova 21/02",
-   "tax": "R$ 150,00",
-   "site": "www.marinha.mil.br"
+   "tax": "R$ 150,00"
   },
   {
    "id": "pci-ufpa-pa-abre-selecao-para-bolsista-com-remuneracao-de-1850",
@@ -611,10 +653,10 @@
    "fonte": "PCI Concursos",
    "nac": "Forças Armadas",
    "uf": "SP",
+   "site": "ingresso.eear.fab.mil.br",
    "pd": "2027-04-11",
    "px": "Prova 11/04",
-   "tax": "R$ 100,00",
-   "site": "ingresso.eear.fab.mil.br"
+   "tax": "R$ 100,00"
   },
   {
    "id": "pci-agsus-brasil-processo-seletivo-oferece-500-vagas-imediatas-para-medicos-com-salarios-de-17269",
@@ -633,10 +675,10 @@
    "fonte": "PCI Concursos",
    "nac": "Outros nacionais",
    "uf": "",
+   "site": "www.avalia.org.br",
    "pd": "2027-01-24",
    "px": "Prova 24/01",
-   "tax": "R$ 350,00",
-   "site": "www.avalia.org.br"
+   "tax": "R$ 350,00"
   },
   {
    "id": "pci-ifsp-abre-concurso-publico-para-cargos-tecnico-administrativos",
@@ -655,8 +697,8 @@
    "fonte": "PCI Concursos",
    "nac": "Institutos e universidades federais",
    "uf": "SP",
-   "tax": "R$ 120,00 a R$ 150,00",
-   "site": "concursopublico.ifsp.edu.br"
+   "site": "concursopublico.ifsp.edu.br",
+   "tax": "R$ 120,00 a R$ 150,00"
   },
   {
    "id": "pci-ifto-to-abre-selecao-com-31-vagas-para-profissionais-de-aee-e-libras",
@@ -675,9 +717,9 @@
    "fonte": "PCI Concursos",
    "nac": "Institutos e universidades federais",
    "uf": "TO",
+   "tax": "Gratuita",
    "pd": "2027-01-12",
-   "px": "Prova 12/01",
-   "tax": "Gratuita"
+   "px": "Prova 12/01"
   },
   {
    "id": "pci-prefeitura-de-capim-branco-mg-abre-selecao-para-reserva-em-diversos-cargos-na-educacao",
