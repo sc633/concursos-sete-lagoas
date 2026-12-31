@@ -1,6 +1,28 @@
 {
  "editais": [
   {
+   "id": "pci-agu-df-abre-concursos-com-170-vagas-para-advogados-e-procuradores",
+   "t": "AGU - DF abre concursos com 170 vagas para advogados e procuradores",
+   "org": "AGU",
+   "c": "",
+   "y": "Concurso público",
+   "lv": "S",
+   "esc": "Superior",
+   "v": "170 vagas",
+   "sal": "até R$ 27.264,30",
+   "cargos": "Vários Cargos",
+   "i": "2027-05-11",
+   "f": "2027-06-03",
+   "u": "https://www.pciconcursos.com.br/noticias/agu-df-abre-concursos-com-170-vagas-para-advogados-e-procuradores",
+   "fonte": "PCI Concursos",
+   "nac": "MPU / DPU / AGU",
+   "uf": "DF",
+   "lido_em": "2026-12-30",
+   "pd": "2027-07-25",
+   "px": "Prova 25/07",
+   "tax": "R$ 96,00 a R$ 375,00"
+  },
+  {
    "id": "pci-marinha-do-brasil-sspm-abre-concurso-com-1000-vagas-para-escolas-de-aprendizes-marinheiros",
    "t": "Marinha do Brasil - SSPM abre concurso com 1.000 vagas para Escolas de Aprendizes-Marinheiros",
    "org": "Marinha do Brasil - SSPM abre concurso com 1.000 vagas para Escolas de Aprendizes-Marinheiros",
@@ -364,6 +386,28 @@
    "pd": "2027-04-18",
    "px": "Prova 18/04",
    "tax": "R$ 160,00"
+  },
+  {
+   "id": "pci-defensoria-publica-da-uniao-df-abre-concurso-com-subsidio-de-28955",
+   "t": "Defensoria Pública da União - DF abre concurso com subsídio de R$ 28.955,25",
+   "org": "Defensoria Pública da União",
+   "c": "",
+   "y": "Concurso público",
+   "lv": "S",
+   "esc": "Superior",
+   "v": "14 vagas",
+   "sal": "até R$ 28.955,25",
+   "cargos": "Defensor Público Federal de Segunda Categoria",
+   "i": "2026-12-31",
+   "f": "2027-01-25",
+   "u": "https://www.pciconcursos.com.br/noticias/defensoria-publica-da-uniao-df-abre-concurso-com-subsidio-de-28955",
+   "fonte": "PCI Concursos",
+   "nac": "MPU / DPU / AGU",
+   "uf": "DF",
+   "lido_em": "2026-12-30",
+   "pd": "2027-03-14",
+   "px": "Prova 14/03",
+   "tax": "R$ 300,00"
   },
   {
    "id": "pci-ifrs-rs-abre-selecao-para-estagio-de-niveis-medio-e-superior-em-farroupilha-com-bolsas-de-ate-1055",
